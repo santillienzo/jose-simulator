@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>José Simulator</title>
+<meta name="claude:search" content="José Simulator es un juego 3D para el navegador: manejás a José, un venezolano de viaje laboral en Mendoza, Argentina, que se la pasa haciendo misiones secundarias. Saca fotos a monumentos, toma mate en la plaza, compra tortitas, prueba Malbec en una bodega y sube al Cerro de la Gloria con el Aconcagua de fondo. Mendocinos y compañeros de viaje le ofrecen misiones propias. Mundo low-poly con ciclo de día, siesta, viento Zonda y acequias, al estilo de un mundo abierto en tercera persona.">
+<meta name="description" content="José Simulator: juego 3D gratis en el navegador. Manejá a José, un venezolano de Tinaquillo de viaje laboral en Mendoza, y cumplí misiones: fotos al Cerro de la Gloria y al Aconcagua, mate en la plaza, Malbec en la bodega y favores para mendocinos y compañeros de viaje.">
+<meta name="keywords" content="José Simulator, juego 3D, juego de navegador, Mendoza, Venezuela, Tinaquillo, mundo abierto, Aconcagua, Malbec">
+<meta name="application-name" content="José Simulator">
+<meta name="apple-mobile-web-app-title" content="José Simulator">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#3d9be9">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="José Simulator">
+<meta property="og:title" content="José Simulator">
+<meta property="og:description" content="Un venezolano de Tinaquillo en Mendoza. Viaje de trabajo… pero el foco está en otro lado. Juego 3D gratis en el navegador.">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="José Simulator">
+<meta name="twitter:description" content="Un venezolano de Tinaquillo en Mendoza. Viaje de trabajo… pero el foco está en otro lado. Juego 3D gratis en el navegador.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMzZDliZTkiLz48cGF0aCBkPSJNMTEgNjRjMi05IDEwLTEzIDIxLTEzczE5IDQgMjEgMTN6IiBmaWxsPSIjMWMxZTI0Ii8+PHBhdGggZD0iTTI0IDUybDggNCA4LTR2LTRIMjR6IiBmaWxsPSIjMmEyZDM0Ii8+PHJlY3QgeD0iMjciIHk9IjQ0IiB3aWR0aD0iMTAiIGhlaWdodD0iOCIgZmlsbD0iI2E4NzE0YyIvPjxlbGxpcHNlIGN4PSIxMy42IiBjeT0iMzUiIHJ4PSIzLjYiIHJ5PSI1IiBmaWxsPSIjYjc3ZDU2Ii8+PGVsbGlwc2UgY3g9IjUwLjQiIGN5PSIzNSIgcng9IjMuNiIgcnk9IjUiIGZpbGw9IiNiNzdkNTYiLz48ZWxsaXBzZSBjeD0iMzIiIGN5PSIzNS41IiByeD0iMTgiIHJ5PSIxOC41IiBmaWxsPSIjYzI4YTYyIi8+PGcgZmlsbD0iIzE3MTEwZSI+PHBhdGggZD0iTTEzLjUgMzJjLTItMTIgNi0yMSAxOC41LTIxczIwLjUgOSAxOC41IDIxYy0xLTMtMy01LTUtNi0zIDEtNiAxLTkgMC00IDEtOCAxLTEyIDAtNCAxLTcgMy0xMSA2eiIvPjxjaXJjbGUgY3g9IjE5IiBjeT0iMTciIHI9IjYuNSIvPjxjaXJjbGUgY3g9IjI3IiBjeT0iMTIiIHI9IjciLz48Y2lyY2xlIGN4PSIzNi41IiBjeT0iMTEuNSIgcj0iNyIvPjxjaXJjbGUgY3g9IjQ1IiBjeT0iMTYuNSIgcj0iNi41Ii8+PGNpcmNsZSBjeD0iMTUuNSIgY3k9IjI0IiByPSI1Ii8+PGNpcmNsZSBjeD0iNDkiIGN5PSIyNCIgcj0iNSIvPjxwYXRoIGQ9Ik0yOSAyNGM2LTIgMTMgMCAxNiA2LTMtMi03LTItMTAgMCAwLTMtMy01LTYtNnoiLz48L2c+PHBhdGggZD0iTTE5LjUgMzAuOGw3LjUtMS40TTM3IDI5LjRsNy41IDEuNCIgc3Ryb2tlPSIjMTcxMTBlIiBzdHJva2Utd2lkdGg9IjIuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTIwLjUgMzUuNnEzLjEtMi44IDYuMiAwTTM3LjMgMzUuNnEzLjEtMi44IDYuMiAwIiBzdHJva2U9IiMyNDE2MGUiIHN0cm9rZS13aWR0aD0iMi4zIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48Y2lyY2xlIGN4PSIyMS41IiBjeT0iNDEiIHI9IjIuOCIgZmlsbD0iI2Q2OGU2YSIgb3BhY2l0eT0iLjU1Ii8+PGNpcmNsZSBjeD0iNDIuNSIgY3k9IjQxIiByPSIyLjgiIGZpbGw9IiNkNjhlNmEiIG9wYWNpdHk9Ii41NSIvPjxlbGxpcHNlIGN4PSIzMiIgY3k9IjQwIiByeD0iMi42IiByeT0iMiIgZmlsbD0iI2EwNmI0OCIvPjxwYXRoIGQ9Ik0yNC41IDQ0LjJxNy41IDYuMyAxNSAwIiBzdHJva2U9IiM3YTNlMzAiIHN0cm9rZS13aWR0aD0iMi41IiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=">
+<link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#3d9be9;--sun:#ffc845;--malbec:#8a1538;--ink:#1d1a24;--panel:rgba(255,252,246,.95);--leaf:#4f8a3a;--line:rgba(29,26,36,.14)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#3d9be9;font:16px/1.4 Nunito,system-ui,sans-serif;color:var(--ink);-webkit-user-select:none;user-select:none;touch-action:none;-webkit-tap-highlight-color:transparent}
+canvas{display:block}
+h1,h2,h3,.ti{font-family:"Lilita One",Nunito,sans-serif;font-weight:400;margin:0;letter-spacing:.01em}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#start{position:fixed;inset:0;z-index:50;display:grid;grid-template-rows:1fr auto;background:#3d9be9;color:#fff;overflow:auto}
+#start svg{position:absolute;inset:0;width:100%;height:100%}
+#start .wrap{position:relative;align-self:center;justify-self:center;width:min(1040px,100%);padding:28px 20px;display:grid;gap:18px}
+#start h1{font-size:clamp(52px,11vw,124px);line-height:.92;color:#fff;text-shadow:0 6px 0 var(--malbec),0 12px 30px rgba(0,0,0,.25)}
+#start h1 span{display:block;color:var(--sun)}
+#start p.lead{font-size:clamp(17px,2.2vw,21px);max-width:34em;margin:0;font-weight:800;text-shadow:0 2px 6px rgba(0,0,0,.25)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.big{border:0;border-radius:16px;padding:14px 26px;min-height:52px;font-family:"Lilita One";font-size:22px;background:var(--sun);color:var(--ink);box-shadow:0 5px 0 #b8860b}
+.big.alt{background:#fff;box-shadow:0 5px 0 #9fb4c8}
+.big:active{transform:translateY(3px);box-shadow:0 2px 0 #b8860b}
+.big:disabled{opacity:.6;cursor:wait}
+#keys{position:relative;background:rgba(18,30,48,.82);padding:14px 20px;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;font-size:14px;font-weight:800}
+#keys b{display:inline-block;background:#fff;color:var(--ink);border-radius:6px;padding:1px 7px;margin-right:6px;font-size:13px}
+#loadmsg{font-weight:800;font-size:15px;opacity:.9}
+</style>
+<div id="start">
+  <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <rect width="1200" height="800" fill="#3d9be9"/>
+    <circle cx="930" cy="170" r="70" fill="#ffc845"/>
+    <path d="M0 520 L140 380 L230 450 L380 250 L470 330 L560 170 L680 320 L760 270 L880 400 L1000 300 L1200 470 L1200 800 L0 800Z" fill="#7d8fa6"/>
+    <path d="M520 220 L560 170 L600 220 L580 215 L560 235 L540 212Z M350 290 L380 250 L410 290 L380 280Z M735 300 L760 270 L790 305 L762 296Z" fill="#fff"/>
+    <path d="M0 600 L180 520 L330 580 L520 500 L700 590 L900 520 L1200 600 L1200 800 L0 800Z" fill="#a98a66"/>
+    <rect y="640" width="1200" height="160" fill="#5f8f3c"/>
+    <g fill="#3f6e2b">
+      <circle cx="60" cy="630" r="60"/><circle cx="170" cy="645" r="50"/><circle cx="1080" cy="630" r="62"/><circle cx="1170" cy="650" r="48"/>
+    </g>
+    <g stroke="#2f5a8a" stroke-width="10"><line x1="0" y1="742" x2="1200" y2="742"/></g>
+    <g fill="#5b3f2b"><rect x="54" y="660" width="12" height="80"/><rect x="164" y="670" width="10" height="70"/><rect x="1074" y="660" width="12" height="80"/></g>
+  </svg>
+  <div class="wrap">
+    <h1>José<span>Simulator</span></h1>
+    <p class="lead">José es venezolano y vino a Mendoza por trabajo. El trabajo puede esperar: hay cerros que subir, mates que compartir, fotos que sacar y un Malbec que probar. En el camino, mendocinos y compañeros de viaje le van a pedir favores.</p>
+    <div class="btns">
+      <button class="big" id="bPlay" disabled>Cargando…</button>
+      <button class="big alt" id="bCont" hidden>Continuar partida</button>
+    </div>
+    <div id="loadmsg">Preparando la provincia…</div>
+  </div>
+  <div id="keys">
+    <span><b>WASD</b>caminar</span><span><b>Shift</b>correr</span><span><b>Espacio</b>saltar</span><span><b>Arrastrar</b>girar cámara</span><span><b>E</b>hablar / usar</span><span><b>F</b>cámara de fotos</span><span><b>Q</b>misiones</span><span><b>G</b>galería</span>
+  </div>
+</div>
+
+<style>
+#hud{position:fixed;inset:0;pointer-events:none;z-index:10}
+#hud > *{pointer-events:auto}
+.card{background:var(--panel);border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,.18)}
+#clock{position:absolute;left:12px;top:12px;padding:8px 14px;display:flex;align-items:center;gap:10px}
+#clock .t{font-family:"Lilita One";font-size:26px;line-height:1}
+#clock .s{font-size:13px;font-weight:800;opacity:.75}
+#clock .tag{font-size:12px;font-weight:900;padding:2px 8px;border-radius:99px;background:var(--malbec);color:#fff}
+#track{position:absolute;left:12px;top:70px;width:min(300px,calc(100vw - 210px));padding:10px 12px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:center;cursor:pointer}
+#track .arrow{grid-row:span 2;width:40px;height:40px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+#track .arrow svg{width:24px;height:24px;transition:transform .1s linear}
+#track .tt{font-weight:900;font-size:15px;line-height:1.15}
+#track .td{font-size:13px;font-weight:700;opacity:.75}
+#prog{position:absolute;left:12px;top:150px;font-size:13px;font-weight:900;padding:4px 10px}
+#mapw{position:absolute;right:12px;top:12px;width:150px;height:150px;border-radius:50%;overflow:hidden;border:4px solid #fff;box-shadow:0 4px 18px rgba(0,0,0,.25);background:#cdb48a}
+#mapw .n{position:absolute;top:2px;left:50%;transform:translateX(-50%);font:900 12px Nunito;color:#fff;text-shadow:0 1px 3px #000}
+#tools{position:absolute;right:12px;top:172px;display:flex;flex-direction:column;gap:8px}
+.tb{width:150px;min-height:44px;border:0;border-radius:12px;background:var(--panel);font-weight:900;font-size:14px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;box-shadow:0 3px 10px rgba(0,0,0,.18)}
+.tb kbd{font:900 12px Nunito;background:var(--ink);color:#fff;border-radius:5px;padding:1px 6px}
+#prompt{position:absolute;left:50%;bottom:150px;transform:translateX(-50%);padding:10px 18px;font-weight:900;white-space:nowrap;cursor:pointer}
+#prompt kbd{font:900 13px Nunito;background:var(--sun);border-radius:6px;padding:2px 8px;margin-right:8px}
+#toasts{position:absolute;left:50%;top:14px;transform:translateX(-50%);display:grid;gap:8px;justify-items:center;pointer-events:none;width:min(520px,calc(100vw - 340px))}
+.toast{background:var(--ink);color:#fff;border-radius:12px;padding:10px 16px;font-weight:800;font-size:15px;text-align:center;box-shadow:0 6px 18px rgba(0,0,0,.25);animation:tin .3s ease-out}
+.toast.win{background:var(--malbec)}
+.toast.win b{color:var(--sun);display:block;font-family:"Lilita One";font-weight:400;font-size:19px}
+@keyframes tin{from{opacity:0;transform:translateY(-10px)}}
+#phone{position:absolute;right:12px;bottom:120px;width:min(320px,calc(100vw - 24px));padding:12px;display:grid;grid-template-columns:44px 1fr;gap:10px;transform:translateX(120%);transition:transform .35s ease}
+#phone.on{transform:none}
+#phone .av{width:44px;height:44px;border-radius:50%;background:var(--sky);color:#fff;font-family:"Lilita One";display:grid;place-items:center;font-size:18px}
+#phone .who{font-weight:900;font-size:14px}
+#phone .msg{font-size:14px;font-weight:700}
+#dlg{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);width:min(760px,calc(100vw - 24px));padding:16px 20px 14px}
+#dlg .who{display:inline-block;font-family:"Lilita One";font-size:19px;color:#fff;background:var(--malbec);padding:2px 12px;border-radius:8px;margin-bottom:8px}
+#dlg .who.jose{background:var(--sky)}
+#dlg .txt{font-size:18px;font-weight:700;min-height:2.8em}
+#dlg .ch{display:grid;gap:8px;margin-top:10px}
+#dlg .ch button{text-align:left;border:2px solid var(--ink);background:#fff;border-radius:10px;padding:10px 14px;min-height:44px;font-weight:800}
+#dlg .ch button:hover{background:var(--sun)}
+#dlg .nx{font-size:12px;font-weight:900;opacity:.55;text-align:right}
+#vf{position:fixed;inset:0;z-index:12;pointer-events:none}
+#vf .c{position:absolute;width:60px;height:60px;border:4px solid #fff}
+#vf .c1{left:6%;top:9%;border-right:0;border-bottom:0}#vf .c2{right:6%;top:9%;border-left:0;border-bottom:0}#vf .c3{left:6%;bottom:12%;border-right:0;border-top:0}#vf .c4{right:6%;bottom:12%;border-left:0;border-top:0}
+#vf .x{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border:2px solid #fff;border-radius:50%}
+#vf .x::after{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px;background:#ff4d4d;border-radius:50%}
+#vf .info{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);color:#fff;font-weight:900;text-shadow:0 1px 4px #000;text-align:center;font-size:15px;width:90%}
+#vf .rec{position:absolute;left:calc(6% + 10px);top:calc(9% + 12px);color:#fff;font-weight:900;text-shadow:0 1px 4px #000}
+#flash{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:30;transition:opacity .35s}
+#fade{position:fixed;inset:0;background:#0b1430;opacity:0;pointer-events:none;z-index:31;transition:opacity .6s;display:grid;place-items:center;color:#fff;font-family:"Lilita One";font-size:34px}
+#dust{position:fixed;inset:0;background:#c9a15f;opacity:0;pointer-events:none;z-index:5;mix-blend-mode:multiply;transition:opacity 2s}
+.modal{position:fixed;inset:0;z-index:40;background:rgba(11,20,48,.55);display:grid;place-items:center;padding:16px}
+.modal .box{width:min(720px,100%);max-height:calc(100vh - 32px);overflow:auto;padding:20px 22px}
+.modal h2{font-size:32px;line-height:1.05;margin-bottom:4px}
+.modal .sub{font-weight:800;opacity:.7;margin:0 0 14px}
+.modal .close{float:right;border:0;background:var(--ink);color:#fff;border-radius:10px;min-height:44px;padding:0 14px;font-weight:900}
+.ml{display:grid;gap:8px}
+.mi{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;border:2px solid var(--line);border-radius:12px;padding:8px 12px;background:#fff;text-align:left;width:100%;min-height:44px}
+.mi.tr{border-color:var(--sky);background:#eef6fd}
+.mi .ck{width:30px;height:30px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font-weight:900}
+.mi.ok .ck{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.mi.ok .nm{text-decoration:line-through;opacity:.6}
+.mi .nm{font-weight:900}
+.gh{font-family:"Lilita One";font-size:20px;margin:10px 0 0}
+.mi .ds{font-size:14px;font-weight:700;opacity:.75}
+.mi .kd{font-size:12px;font-weight:900;padding:2px 8px;border-radius:99px;background:var(--ink);color:#fff}
+.mi .kd.foto{background:var(--sky)}.mi .kd.talk{background:var(--malbec)}.mi .kd.lugar{background:var(--leaf)}
+.modal h3{font-size:22px;margin:18px 0 8px}
+#gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px}
+#gal figure{flex:0 0 min(420px,82%);scroll-snap-align:center;margin:0;background:#fff;padding:10px 10px 12px;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.2);transform:rotate(-1deg)}
+#gal figure:nth-child(even){transform:rotate(1.2deg)}
+#gal img{width:100%;display:block;border-radius:2px}
+#gal figcaption{font-weight:900;margin-top:8px;font-size:15px}
+#gal figcaption small{display:block;font-weight:700;opacity:.6}
+.gnav{display:flex;gap:8px;justify-content:flex-end}
+.gnav button{border:0;background:var(--sun);border-radius:10px;min-height:44px;min-width:44px;font-weight:900;padding:0 14px}
+#end .box{text-align:center}
+#end .stats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0}
+#end .stats div{background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 16px;font-weight:800}
+#end .stats b{display:block;font-family:"Lilita One";font-weight:400;font-size:34px;color:var(--malbec)}
+#mob{position:fixed;inset:0;pointer-events:none;z-index:11}
+#joy{position:absolute;left:22px;bottom:26px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.28);border:3px solid rgba(255,255,255,.7);pointer-events:auto;touch-action:none}
+#knob{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px;border-radius:50%;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.3)}
+#mbtn{position:absolute;right:16px;bottom:26px;display:grid;grid-template-columns:repeat(2,64px);gap:10px;pointer-events:auto}
+#mbtn button{width:64px;height:64px;border-radius:50%;border:0;background:rgba(255,252,246,.9);font-weight:900;font-size:13px;box-shadow:0 3px 10px rgba(0,0,0,.25);touch-action:none}
+#mbtn button.on{background:var(--sun)}
+@media (max-width:640px){
+  #clock .t{font-size:21px}
+  #track{top:62px;width:calc(100vw - 150px)}
+  #prog{top:142px}
+  #mapw{width:110px;height:110px}
+  #tools{top:130px}
+  .tb{width:110px;font-size:13px}
+  .tb kbd{display:none}
+  #toasts{width:calc(100vw - 24px);top:auto;bottom:180px}
+  #dlg .txt{font-size:16px}
+  #prompt{bottom:180px}
+}
+</style>
+<div id="hud" hidden>
+  <div id="clock" class="card"><div><div class="t" id="cT">09:30</div><div class="s" id="cS">Mañana · Día 1</div></div><span class="tag" id="cTag" hidden>Siesta</span></div>
+  <div id="track" class="card" title="Ver misiones">
+    <div class="arrow"><svg viewBox="0 0 24 24" id="arw"><path d="M12 2 L20 20 L12 15 L4 20Z" fill="#ffc845"/></svg></div>
+    <div class="tt" id="tT">—</div><div class="td" id="tD">—</div>
+  </div>
+  <div id="prog" class="card">Misiones 0/21 · Logros 0/5</div>
+  <div id="mapw"><canvas id="map" width="300" height="300" style="width:100%;height:100%"></canvas><span class="n">N</span></div>
+  <div id="tools">
+    <button class="tb" id="bLog">Misiones <kbd>Q</kbd></button>
+    <button class="tb" id="bGal">Galería <kbd>G</kbd></button>
+    <button class="tb" id="bCam">Cámara <kbd>F</kbd></button>
+  </div>
+  <div id="toasts"></div>
+  <div id="prompt" class="card" hidden><kbd>E</kbd><span id="pT"></span></div>
+  <div id="phone" class="card"><div class="av">JF</div><div><div class="who" id="phW">Jefe · Ing. Ramírez</div><div class="msg" id="phM"></div></div></div>
+  <div id="dlg" class="card" hidden><div class="who" id="dW"></div><div class="txt" id="dT"></div><div class="ch" id="dC"></div><div class="nx" id="dN">E / clic para seguir</div></div>
+</div>
+<div id="vf" hidden><div class="c c1"></div><div class="c c2"></div><div class="c c3"></div><div class="c c4"></div><div class="x"></div><div class="rec" id="vZ">1.0x</div><div class="info" id="vI">Clic o Espacio: disparar · Rueda o +/−: zoom · F: salir</div></div>
+<div id="mob" hidden><div id="joy"><div id="knob"></div></div><div id="mbtn"><button id="mJump">Saltar</button><button id="mAct">Usar</button><button id="mRun">Correr</button><button id="mCam">Foto</button></div></div>
+<div id="flash"></div><div id="fade"><span id="fadeT"></span></div><div id="dust"></div>
+
+<div class="modal" id="mLog" hidden><div class="box card">
+  <button class="close" data-close="mLog">Cerrar</button>
+  <h2>Misiones de José</h2><p class="sub">Tocá una misión para seguirla con la flecha.</p>
+  <div class="ml" id="logList"></div>
+  <h3>Logros secretos</h3><div class="ml" id="achList"></div>
+</div></div>
+<div class="modal" id="mGal" hidden><div class="box card">
+  <button class="close" data-close="mGal">Cerrar</button>
+  <h2>Galería</h2><p class="sub" id="galSub">Todavía no sacaste fotos. Apretá F.</p>
+  <div id="gal"></div>
+  <div class="gnav"><button id="gPrev" aria-label="Anterior">‹</button><button id="gNext" aria-label="Siguiente">›</button></div>
+</div></div>
+<div class="modal" id="end" hidden><div class="box card">
+  <h2>¡José Simulator completado!</h2>
+  <p class="sub">José conoció Mendoza de punta a punta. El informe para el jefe sigue en blanco.</p>
+  <div class="stats" id="endStats"></div>
+  <div class="btns" style="justify-content:center">
+    <button class="big" id="eKeep">Seguir paseando</button>
+    <button class="big alt" id="eGal">Ver galería</button>
+    <button class="big alt" id="eNew">Nueva partida</button>
+  </div>
+</div></div>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';
+{
+try{await Promise.race([document.fonts.load('40px "Lilita One"'),new Promise(r=>setTimeout(r,2500))])}catch(e){}
+const $=id=>document.getElementById(id);
+const TAU=Math.PI*2, clamp=(v,a,b)=>v<a?a:v>b?b:v, lerp=(a,b,t)=>a+(b-a)*t;
+let seed=7; const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const isTouch=matchMedia('(pointer:coarse)').matches||'ontouchstart' in window;
+
+/* ---------------- renderer / scene ---------------- */
+const renderer=new THREE.WebGLRenderer({antialias:!isTouch,powerPreference:'high-performance'});
+renderer.setPixelRatio(Math.min(devicePixelRatio,isTouch?1.5:1.75));
+renderer.setSize(innerWidth,innerHeight);
+renderer.shadowMap.enabled=true; renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+document.body.prepend(renderer.domElement);
+const cvs=renderer.domElement; cvs.style.touchAction='none';
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(60,innerWidth/innerHeight,0.3,6000);
+scene.background=new THREE.Color(0x8fc8f2);
+scene.fog=new THREE.Fog(0x8fc8f2,280,2800);
+const hemi=new THREE.HemisphereLight(0xe4f1ff,0x8a7a5a,1.25); scene.add(hemi);
+const sun=new THREE.DirectionalLight(0xfff0d0,2.4); sun.castShadow=true;
+sun.shadow.mapSize.set(isTouch?1024:2048,isTouch?1024:2048);
+Object.assign(sun.shadow.camera,{left:-70,right:70,top:70,bottom:-70,near:1,far:500}); sun.shadow.bias=-0.0008; sun.shadow.normalBias=0.04;
+scene.add(sun,sun.target);
+const sunDisc=new THREE.Mesh(new THREE.SphereGeometry(60,16,12),new THREE.MeshBasicMaterial({color:0xfff3c4,fog:false})); scene.add(sunDisc);
+addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+
+/* ---------------- helpers ---------------- */
+const MC={};
+function mat(c,ex){const k=c+'|'+(ex?JSON.stringify(ex):'');return MC[k]||(MC[k]=new THREE.MeshLambertMaterial(Object.assign({color:c},ex||{})))}
+function mesh(geo,m,x=0,y=0,z=0,parent=scene,sh=true){const o=new THREE.Mesh(geo,typeof m==='number'?mat(m):m);o.position.set(x,y,z);if(sh){o.castShadow=true;o.receiveShadow=true}parent.add(o);return o}
+function box(w,h,d,c,x,y,z,parent=scene,sh=true){return mesh(new THREE.BoxGeometry(w,h,d),c,x,y,z,parent,sh)}
+function flat(w,d,c,x,z,y=0.02,rot=0){const o=new THREE.Mesh(new THREE.PlaneGeometry(w,d),typeof c==='number'?mat(c):c);o.rotation.set(-Math.PI/2,0,rot);o.position.set(x,y,z);o.receiveShadow=true;scene.add(o);return o}
+function canvasTex(w,h,draw,rep){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;if(rep){t.wrapS=t.wrapT=THREE.RepeatWrapping}t.anisotropy=4;return t}
+function signTex(text,bg,fg,w=512,h=128){return canvasTex(w,h,(g)=>{g.fillStyle=bg;g.fillRect(0,0,w,h);g.strokeStyle=fg;g.lineWidth=6;g.strokeRect(8,8,w-16,h-16);g.fillStyle=fg;g.font=`${Math.floor(h*.46)}px "Lilita One", sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(text,w/2,h/2+3,w-40)})}
+function sign(text,x,y,z,ry=0,w=6,h=1.5,bg='#8a1538',fg='#fff'){const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({map:signTex(text,bg,fg,512,Math.round(512*h/w)),side:THREE.DoubleSide}));m.position.set(x,y,z);m.rotation.y=ry;scene.add(m);return m}
+
+/* ---------------- world data ---------------- */
+const ST=[-150,-90,-30,30,90,150];          // streets (both axes)
+const CERRO={x:-430,z:-20,R:78,H:40};
+function getH(x,z){const d=Math.hypot(x-CERRO.x,z-CERRO.z);if(d<9.5)return CERRO.H+0.1;return d<CERRO.R?CERRO.H*(0.5+0.5*Math.cos(Math.PI*d/CERRO.R)):0}
+const nearStreet=v=>ST.some(s=>Math.abs(v-s)<6.2);
+function inAcequia(x,z){
+  if(Math.abs(x)>158||Math.abs(z)>158)return false;
+  for(const s of ST)for(const o of [-5.6,5.6]){
+    if(Math.abs(x-(s+o))<0.5&&!nearStreet(z))return true;
+    if(Math.abs(z-(s+o))<0.5&&!nearStreet(x))return true;
+  }return false;
+}
+const cols=[]; const addCol=(x0,z0,x1,z1,h=99)=>cols.push({x0,z0,x1,z1,h});
+const ellipses=[];
+const ints=[]; const addInt=(o)=>{ints.push(o);return o};
+const animated=[];
+
+/* ---------------- textures ---------------- */
+const winMap=canvasTex(64,64,(g)=>{g.fillStyle='#fff';g.fillRect(0,0,64,64);g.fillStyle='#7f93a8';g.fillRect(14,12,36,34);g.fillStyle='#d9d9d9';g.fillRect(14,44,36,4);g.fillStyle='#a9bccf';g.fillRect(14,12,36,6)},true);
+const winEm=canvasTex(64,64,(g)=>{g.fillStyle='#000';g.fillRect(0,0,64,64);g.fillStyle='#ffcf7a';g.fillRect(14,12,36,34)},true);
+const bMats=[0xe9dcc6,0xd8c3a5,0xc7d3d9,0xf1e3b8,0xd9a98b,0xbfc9b2,0xe6cfc4,0xa9b4bf].map(c=>new THREE.MeshLambertMaterial({color:c,map:winMap,emissiveMap:winEm,emissive:0xffffff,emissiveIntensity:0}));
+const azulejo=canvasTex(128,128,(g)=>{for(let i=0;i<4;i++)for(let j=0;j<4;j++){const x=i*32,y=j*32;g.fillStyle='#f6f1e3';g.fillRect(x,y,32,32);g.fillStyle=(i+j)%2?'#1f4fa0':'#e2a72e';g.beginPath();g.arc(x+16,y+16,10,0,TAU);g.fill();g.fillStyle='#f6f1e3';g.beginPath();g.arc(x+16,y+16,5,0,TAU);g.fill();g.fillStyle='#1f4fa0';[[0,0],[32,0],[0,32],[32,32]].forEach(([a,b])=>{g.beginPath();g.arc(x+a,y+b,6,0,TAU);g.fill()});g.strokeStyle='#cfc5ad';g.strokeRect(x+.5,y+.5,31,31)}},true);
+const tileMat=new THREE.MeshLambertMaterial({map:azulejo});
+
+function building(cx,cz,w,d,h,mi){
+  const geo=new THREE.BoxGeometry(w,h,d); const uv=geo.attributes.uv;
+  for(let f=0;f<6;f++)for(let k=0;k<4;k++){const i=f*4+k;
+    if(f===2||f===3){uv.setXY(i,0.03,0.03);continue}
+    const along=(f<2)?d:w; uv.setXY(i,uv.getX(i)*Math.max(1,Math.round(along/4)),uv.getY(i)*Math.max(1,Math.round(h/3.6)));}
+  const m=mesh(geo,bMats[mi%bMats.length],cx,h/2,cz);
+  box(w+0.4,0.5,d+0.4,0x8f8578,cx,h+0.25,cz);
+  addCol(cx-w/2,cz-d/2,cx+w/2,cz+d/2);
+  return m;
+}
+
+/* ---------------- ground & streets ---------------- */
+flat(5000,5000,0xcdb48a,0,0,0);
+flat(318,318,0xc6c0b4,0,0,0.01);
+for(const s of ST){flat(10,318,0x4b4b52,s,0,0.03);flat(318,10,0x4b4b52,0,s,0.031);}
+for(const s of ST){for(const o of [-5.6,5.6]){
+  flat(1.3,318,0x8d8a84,s+o,0,0.02);flat(0.9,318,0x3d7f98,s+o,0,0.024);
+  flat(318,1.3,0x8d8a84,0,s+o,0.021);flat(318,0.9,0x3d7f98,0,s+o,0.025);}}
+// Peatonal Sarmiento (z=-30, east of x=30)
+const peat=canvasTex(64,64,(g)=>{g.fillStyle='#c79a6b';g.fillRect(0,0,64,64);g.fillStyle='#b5845a';g.fillRect(0,0,32,32);g.fillRect(32,32,32,32)},true); peat.repeat.set(30,3);
+flat(124,12.4,new THREE.MeshLambertMaterial({map:peat}),98,-30,0.036);
+sign('Peatonal Sarmiento',36,3.2,-37.2,Math.PI/2*0,4.6,0.9,'#1f6b3a','#fff');
+// dashed center lines
+const dashG=new THREE.PlaneGeometry(0.25,3); const dashM=mat(0xf2d16b);
+{const d=[];for(const s of ST)for(let v=-156;v<156;v+=8){if(nearStreet(v))continue;d.push([s,v,0]);if(!(s===-30&&v>30))d.push([v,s,1]);}
+ const im=new THREE.InstancedMesh(dashG,dashM,d.length);const o=new THREE.Object3D();
+ d.forEach(([a,b,r],i)=>{o.position.set(r?a:a,0.04,r?b:b);if(r){o.position.set(a,0.04,b)}else{o.position.set(a,0.04,b)}o.rotation.set(-Math.PI/2,0,r?Math.PI/2:0);o.updateMatrix();im.setMatrixAt(i,o.matrix)});scene.add(im);}
+
+/* ---------------- trees (plátanos) ---------------- */
+const trees=[]; const addTree=(x,z,s=1,c)=>trees.push([x,z,s,c]);
+for(const s of ST)for(const o of [-7,7])for(let v=-154;v<=154;v+=9){
+  if(nearStreet(v)||Math.abs(v)<1)continue;
+  if(s===-30&&o<0&&v>38&&false)continue;
+  addTree(s+o,v,0.9+rnd()*0.3); addTree(v,s+o,0.9+rnd()*0.3);
+}
+
+/* ---------------- blocks & buildings ---------------- */
+const special={'0,0':1,'120,120':1,'-120,120':1,'-120,-120':1,'120,-120':1,'120,-60':1};
+const lotSkip={'49.5,-49.5':1,'-70.5,49.5':1,'70.5,49.5':1};
+const villa=new Set(['-60,0','-120,0','-60,60','-120,60']);
+let mi=0;
+for(const bx of [-120,-60,0,60,120])for(const bz of [-120,-60,0,60,120]){
+  if(special[bx+','+bz])continue;
+  if(rnd()<0.12&&!villa.has(bx+','+bz)){building(bx,bz,40,40,16+rnd()*16,mi++);continue}
+  for(const ox of [-10.5,10.5])for(const oz of [-10.5,10.5]){
+    const cx=bx+ox, cz=bz+oz; if(lotSkip[cx+','+cz])continue;
+    const onVilla=villa.has(bx+','+bz)&&((bz===0&&oz>0)||(bz===60&&oz<0));
+    const h=onVilla?4.5+rnd()*3:5+rnd()*rnd()*20;
+    building(cx,cz,19,19,h,mi++);
+  }
+}
+// Villanueva string lights + colourful awnings
+const bulbMat=new THREE.MeshLambertMaterial({color:0xfff1b0,emissive:0xffc860,emissiveIntensity:0.2});
+{const g=new THREE.SphereGeometry(0.12,6,4);const pts=[];
+ for(let x=-146;x<-34;x+=10){if(nearStreet(x))continue;for(let k=0;k<=8;k++){const t=k/8;pts.push([x+ (t-0.5)*0.01,6-Math.sin(t*Math.PI)*1.2,22+t*16])}}
+ const im=new THREE.InstancedMesh(g,bulbMat,pts.length);const o=new THREE.Object3D();pts.forEach((p,i)=>{o.position.set(...p);o.updateMatrix();im.setMatrixAt(i,o.matrix)});scene.add(im);
+ const aw=[0xd94f3d,0x2f8f6b,0xf0b429,0x3d6fd9,0x9b3dd9];let k=0;
+ for(const bx of [-60,-120])for(const ox of [-10.5,10.5]){
+   box(17,0.25,2.2,aw[k++%5],bx+ox,3.2,21.1); if(!(bx===-60&&ox===-10.5))box(17,0.25,2.2,aw[k++%5],bx+ox,3.2,38.9);
+ }
+ sign('Arístides Villanueva',-36.5,3.2,25,Math.PI/2,4.8,0.9,'#1f6b3a','#fff');
+}
+
+/* ---------------- street lamps ---------------- */
+const lampMat=new THREE.MeshLambertMaterial({color:0xfff6d0,emissive:0xffd58a,emissiveIntensity:0});
+{const posts=[];for(const a of ST)for(const b of ST)posts.push([a+7.5,b+7.5],[a-7.5,b-7.5]);
+ const pg=new THREE.CylinderGeometry(0.09,0.12,5.2,6);pg.translate(0,2.6,0);const bg=new THREE.SphereGeometry(0.35,8,6);bg.translate(0,5.3,0);
+ const ip=new THREE.InstancedMesh(pg,mat(0x2a2d33),posts.length),ib=new THREE.InstancedMesh(bg,lampMat,posts.length);const o=new THREE.Object3D();
+ posts.forEach(([x,z],i)=>{o.position.set(x,0,z);o.updateMatrix();ip.setMatrixAt(i,o.matrix);ib.setMatrixAt(i,o.matrix)});ip.castShadow=true;scene.add(ip,ib);}
+
+/* ---------------- benches ---------------- */
+function bench(x,z,ry,tiled){
+  const g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=ry;scene.add(g);
+  const m=tiled?tileMat:mat(0x7a5232);
+  box(2.2,0.12,0.6,m,0,0.5,0,g);box(2.2,0.6,0.12,m,0,0.85,-0.28,g);
+  if(tiled)box(2.3,0.45,0.6,tileMat,0,0.22,0,g);else for(const s of [-0.95,0.95])box(0.1,0.5,0.55,0x2a2d33,s,0.25,0,g);
+  const c=Math.abs(Math.cos(ry)),hw=c>0.5?1.1:0.35,hd=c>0.5?0.35:1.1;addCol(x-hw,z-hd,x+hw,z+hd,0.9);
+  addInt({x,z,r:2.2,label:'Sentarse en el banco',fn:benchUse,low:1});
+  return g;
+}
+
+/* ---------------- people ---------------- */
+function makePerson(o={}){
+  const g=new THREE.Group();
+  const skin=mat(o.skin||0xd6a77a),top=mat(o.top||0x3366aa),bot=mat(o.bottom||0x333344),hair=mat(o.hair||0x2a1d14);
+  const legs=[],arms=[];
+  for(const s of [-1,1]){const p=new THREE.Group();p.position.set(s*0.11,0.92,0);g.add(p);mesh(new THREE.CapsuleGeometry(0.095,0.6,3,8),bot,0,-0.42,0,p);box(0.16,0.1,0.28,o.shoe||0x2b2b2b,0,-0.87,0.04,p);legs.push(p)}
+  const t=mesh(new THREE.CapsuleGeometry(0.2,0.36,4,10),top,0,1.27,0,g);t.scale.set(1.12,1,0.75);
+  if(o.belly)mesh(new THREE.SphereGeometry(0.22,10,8),top,0,1.18,0.06,g);
+  for(const s of [-1,1]){const p=new THREE.Group();p.position.set(s*0.29,1.5,0);g.add(p);mesh(new THREE.CapsuleGeometry(0.07,0.46,3,8),top,0,-0.28,0,p);mesh(new THREE.SphereGeometry(0.07,8,6),skin,0,-0.6,0,p);arms.push(p)}
+  mesh(new THREE.CylinderGeometry(0.07,0.08,0.12,8),skin,0,1.6,0,g);
+  const head=new THREE.Group();head.position.y=1.8;g.add(head);
+  mesh(new THREE.SphereGeometry(0.16,16,12),skin,0,0,0,head).scale.set(0.95,1.08,0.98);
+  for(const s of [-1,1])mesh(new THREE.SphereGeometry(0.022,6,5),0x1a1410,s*0.055,0.02,0.145,head,false);
+  mesh(new THREE.SphereGeometry(0.02,6,5),o.skinD||0xb98a62,0,-0.03,0.16,head,false);
+  if(!o.bald)mesh(new THREE.SphereGeometry(0.168,14,10,0,TAU,0,Math.PI*(o.long?0.62:0.48)),hair,0,0.015,-0.01,head);
+  else mesh(new THREE.SphereGeometry(0.164,14,10,0,TAU,Math.PI*0.42,Math.PI*0.2),hair,0,0,-0.01,head);
+  if(o.long)box(0.3,0.36,0.1,hair,0,-0.14,-0.11,head);
+  if(o.mustache)box(0.1,0.025,0.03,hair,0,-0.06,0.152,head,false);
+  if(o.crown){for(let i=0;i<7;i++){const a=i/7*TAU;mesh(new THREE.ConeGeometry(0.025,0.08,4),0xe3c35a,Math.cos(a)*0.12,0.15,Math.sin(a)*0.12,head,false)}mesh(new THREE.TorusGeometry(0.125,0.018,6,20),0xe3c35a,0,0.12,0,head,false).rotation.x=Math.PI/2}
+  if(o.glasses){for(const s of [-1,1])mesh(new THREE.TorusGeometry(0.035,0.007,6,14),0x111111,s*0.056,0.025,0.16,head,false);box(0.04,0.008,0.008,0x111111,0,0.03,0.165,head,false)}
+  if(o.hat){mesh(new THREE.CylinderGeometry(0.26,0.26,0.02,16),o.hat,0,0.11,0,head);mesh(new THREE.CylinderGeometry(0.15,0.16,0.14,16),o.hat,0,0.18,0,head)}
+  if(o.cap){mesh(new THREE.SphereGeometry(0.172,14,8,0,TAU,0,Math.PI*0.45),o.cap,0,0.02,0,head);box(0.2,0.02,0.14,o.cap,0,0.07,0.17,head)}
+  g.userData={legs,arms,head};
+  return g;
+}
+function sitPose(p){p.userData.legs.forEach(l=>l.rotation.x=-1.45);p.position.y-=0.42;}
+const npcs=[],NPCPOS={};
+function npc(name,x,z,ry,opts,fn,sit){NPCPOS[name]=[x,z];const p=makePerson(opts);p.position.set(x,getH(x,z),z);p.rotation.y=ry;if(sit)sitPose(p);scene.add(p);const n={name,p,ry,fn,sit};npcs.push(n);addInt({x,z,r:2.8,label:'Hablar con '+name,fn});addCol(x-0.3,z-0.3,x+0.3,z+0.3,2);return n}
+
+/* ---------------- José (from the photo: tan skin, thick dark wavy hair with fringe, big smile, black zip jacket, backpack) ---------------- */
+function makeJose(){
+  const g=new THREE.Group();
+  const skin=mat(0xc28a62),skinD=mat(0xa8714c),hair=mat(0x17110e),jacket=mat(0x1c1e24),jeans=mat(0x2b3a55),lip=mat(0x9a5a48);
+  const legs=[],arms=[];
+  for(const s of [-1,1]){const p=new THREE.Group();p.position.set(s*0.11,0.92,0);g.add(p);
+    mesh(new THREE.CapsuleGeometry(0.1,0.6,3,8),jeans,0,-0.42,0,p);
+    box(0.18,0.11,0.3,0xf2f2f2,0,-0.86,0.04,p);box(0.185,0.03,0.31,0x333333,0,-0.915,0.04,p);legs.push(p)}
+  const t=mesh(new THREE.CapsuleGeometry(0.21,0.38,4,12),jacket,0,1.27,0,g);t.scale.set(1.15,1,0.78);
+  box(0.02,0.5,0.02,0x8a8f99,0,1.3,0.165,g,false);                       // zipper
+  mesh(new THREE.CylinderGeometry(0.135,0.15,0.16,14,1,true),jacket,0,1.6,0,g);   // high collar
+  box(0.42,0.5,0.17,0x26282e,0,1.28,-0.24,g);box(0.34,0.16,0.05,0x30333a,0,1.18,-0.335,g); // backpack
+  for(const s of [-1,1])box(0.05,0.5,0.04,0x111215,s*0.13,1.34,0.16,g,false);            // straps
+  for(const s of [-1,1]){const p=new THREE.Group();p.position.set(s*0.3,1.49,0);g.add(p);
+    mesh(new THREE.CapsuleGeometry(0.078,0.46,3,8),jacket,0,-0.28,0,p);mesh(new THREE.SphereGeometry(0.072,8,6),skin,0,-0.61,0,p);arms.push(p)}
+  mesh(new THREE.CylinderGeometry(0.075,0.085,0.12,10),skin,0,1.62,0,g);
+  const head=new THREE.Group();head.position.y=1.82;g.add(head);
+  mesh(new THREE.SphereGeometry(0.165,20,16),skin,0,0,0,head).scale.set(0.94,1.06,0.97);
+  mesh(new THREE.SphereGeometry(0.1,12,10),skin,0,-0.075,0.03,head).scale.set(1.2,0.78,1); // rounder jaw/cheeks
+  for(const s of [-1,1]){mesh(new THREE.SphereGeometry(0.04,8,6),skin,s*0.158,0,0,head).scale.set(0.5,1,0.8);
+    const e=mesh(new THREE.SphereGeometry(0.026,8,6),0xffffff,s*0.056,0.025,0.142,head,false);e.scale.set(1.1,0.55,0.6); // smiling, narrow eyes
+    mesh(new THREE.SphereGeometry(0.016,8,6),0x24160e,s*0.056,0.025,0.156,head,false).scale.set(1,0.7,0.6);
+    const b=box(0.07,0.018,0.02,hair,s*0.058,0.068,0.148,head,false);b.rotation.z=s*-0.12;           // thick brows
+    mesh(new THREE.SphereGeometry(0.026,8,6),mat(0xc98d66),s*0.082,-0.035,0.122,head,false).scale.set(1,0.6,0.4);} // cheeks
+  mesh(new THREE.SphereGeometry(0.021,8,6),skinD,0,-0.01,0.165,head,false).scale.set(1,0.85,1.1);       // nose
+  const sm=mesh(new THREE.TorusGeometry(0.046,0.008,6,16,Math.PI*0.8),lip,0,-0.052,0.15,head,false);sm.rotation.z=Math.PI*1.1;sm.scale.set(1.2,0.55,1); // closed broad smile
+  // hair: dense top, short sides, wavy fringe falling to the right of the forehead
+  const cap=mesh(new THREE.SphereGeometry(0.176,16,12,0,TAU,0,Math.PI*0.5),hair,0,0.03,-0.015,head);cap.rotation.x=-0.38;
+  const tufts=[[0,0.15,0.04,0.075],[0.07,0.14,0.02,0.07],[-0.07,0.14,0.02,0.07],[0.03,0.16,-0.05,0.075],[-0.04,0.155,-0.06,0.07],[0.1,0.11,-0.04,0.06],[-0.1,0.11,-0.04,0.06],[0,0.13,-0.11,0.07],[0.06,0.12,0.09,0.06],[-0.05,0.13,0.09,0.062],[0.0,0.125,0.115,0.05],[0.12,0.07,0.04,0.05],[-0.12,0.07,0.04,0.05]];
+  for(const [x,y,z,r] of tufts)mesh(new THREE.SphereGeometry(r,9,7),hair,x,y,z,head,false);
+  for(const [x,y,z,r] of [[0.04,0.11,0.135,0.04],[0.08,0.095,0.125,0.034],[-0.01,0.118,0.13,0.034],[0.11,0.075,0.105,0.028]])mesh(new THREE.SphereGeometry(r,8,6),hair,x,y,z,head,false); // fringe
+  for(const s of [-1,1])mesh(new THREE.SphereGeometry(0.06,8,6),hair,s*0.14,0.05,-0.02,head).scale.set(0.5,1,1.3);
+  g.userData={legs,arms,head};
+  g.traverse(o=>{if(o.isMesh)o.castShadow=true});
+  return g;
+}
+const jose=makeJose(); scene.add(jose);
+
+/* ---------------- Plaza Independencia ---------------- */
+function plazaBase(cx,cz,col=0x72a44a,path=0xd9c39a){flat(42,42,col,cx,cz,0.04);flat(42,3.5,path,cx,cz,0.05);flat(3.5,42,path,cx,cz,0.051);flat(57,3,path,cx,cz,0.052,Math.PI/4);flat(57,3,path,cx,cz,0.053,-Math.PI/4);
+  for(const [x,z] of [[-14,-8],[-8,-15],[14,8],[8,15],[-14,8],[-8,15],[14,-8],[8,-15],[-17,-17],[17,17],[-17,17],[17,-17]])addTree(cx+x,cz+z,1.05+rnd()*0.2);}
+plazaBase(0,0);
+{const stone=mat(0xd8d2c4);
+ mesh(new THREE.CylinderGeometry(5,5.3,0.8,32),stone,0,0.4,0);
+ mesh(new THREE.CylinderGeometry(4.5,4.5,0.1,32),new THREE.MeshPhongMaterial({color:0x3d93b8,shininess:80}),0,0.72,0,scene,false);
+ mesh(new THREE.CylinderGeometry(0.6,0.9,1.8,12),stone,0,1.2,0);mesh(new THREE.CylinderGeometry(1.6,0.8,0.3,16),stone,0,2.1,0);
+ const wm=new THREE.MeshLambertMaterial({color:0xcfefff,transparent:true,opacity:0.75});
+ for(let i=0;i<7;i++){const a=i/7*TAU,r=i?2.6:0;const j=mesh(new THREE.CylinderGeometry(0.07,0.14,1,6),wm,Math.cos(a)*r,0,Math.sin(a)*r,scene,false);j.userData.base=i?0.8:2.2;j.userData.ph=i;animated.push(tt=>{const s=(i?1.6:2.8)+Math.sin(tt*3+i)*0.35;j.scale.y=s;j.position.y=j.userData.base+s/2})}
+ addCol(-5,-5,5,5,0.8);
+ sign('Plaza Independencia',0,2.2,-21.3,0,5.6,1,'#1f6b3a','#fff');
+ for(const [x,z,r] of [[12,4,-Math.PI/2],[-12,-4,Math.PI/2],[4,-12,0],[-4,12,Math.PI]])bench(x,z,r);
+}
+
+/* ---------------- Plaza España ---------------- */
+{const cx=120,cz=120;flat(42,42,0xd8b98f,cx,cz,0.04);
+ for(const [x,z] of [[-13,-13],[13,-13],[-13,13],[13,13]]){flat(10,10,0x6f9e47,cx+x,cz+z,0.05);addTree(cx+x,cz+z,1.1)}
+ mesh(new THREE.CylinderGeometry(3.5,3.6,0.7,8),tileMat,cx,0.35,cz);mesh(new THREE.CylinderGeometry(3.1,3.1,0.1,8),new THREE.MeshPhongMaterial({color:0x3d93b8,shininess:80}),cx,0.65,cz,scene,false);addCol(cx-3.5,cz-3.5,cx+3.5,cz+3.5,0.7);
+ const wall=box(16,5,0.8,tileMat,cx,2.5,cz-12.6);box(16.6,0.5,1.1,0xb5532f,cx,5.2,cz-12.6);addCol(cx-8,cz-13,cx+8,cz-12.2);
+ const mural=new THREE.Mesh(new THREE.PlaneGeometry(10,3),new THREE.MeshLambertMaterial({map:canvasTex(512,154,(g,w,h)=>{g.fillStyle='#f6f1e3';g.fillRect(0,0,w,h);g.fillStyle='#1f4fa0';g.fillRect(8,8,w-16,h-16);g.fillStyle='#e2a72e';g.beginPath();g.arc(w/2,h/2+10,46,Math.PI,0);g.fill();g.fillStyle='#f6f1e3';g.font='34px "Lilita One"';g.textAlign='center';g.fillText('PLAZA ESPAÑA',w/2,46);g.fillStyle='#b5532f';for(let i=0;i<9;i++){g.fillRect(40+i*50,h-40,30,20)}})}));
+ mural.position.set(cx,2.6,cz-12.18);scene.add(mural);
+ for(let i=0;i<6;i++){const a=i/6*TAU+0.5;bench(cx+Math.cos(a)*8,cz+Math.sin(a)*8,-a-Math.PI/2,true)}
+}
+/* ---------------- other plazas ---------------- */
+function statue(x,z,ry,label){const g=new THREE.Group();g.position.set(x,0,z);g.rotation.y=ry;scene.add(g);const st=mat(0xcfc8b8),br=mat(0x6e5530);
+  box(3,3,5,st,0,1.5,0,g);box(3.4,0.4,5.4,st,0,3.2,0,g);
+  box(0.9,1,2.4,br,0,4.5,0,g);for(const [a,b] of [[-0.3,0.9],[0.3,0.9],[-0.3,-0.9],[0.3,-0.9]])box(0.2,1.2,0.2,br,a,3.6,b,g);
+  const nk=box(0.5,1.2,0.5,br,0,5.2,1.2,g);nk.rotation.x=0.5;box(0.4,0.4,0.8,br,0,5.75,1.6,g);
+  mesh(new THREE.CapsuleGeometry(0.25,0.6,3,8),br,0,5.6,-0.1,g);mesh(new THREE.SphereGeometry(0.2,8,6),br,0,6.3,-0.05,g);
+  const arm=box(0.12,0.9,0.12,br,0.2,6.2,0.3,g);arm.rotation.x=-0.9;
+  addCol(x-1.8,z-2.8,x+1.8,z+2.8);if(label)sign(label,x,1.6,z+ (Math.abs(ry)<0.1?2.55:-2.55),ry,2.6,0.6,'#5b4630','#f3e2b8');}
+plazaBase(120,-120,0x6f9e47);statue(120,-120,0,'San Martín');sign('Plaza San Martín',120,2.2,-141.3,0,5,1,'#1f6b3a','#fff');
+plazaBase(-120,-120,0x6f9e47);box(1.4,7,1.4,0xd8d2c4,-120,3.5,-120);addCol(-120.7,-120.7,-119.3,-119.3);sign('Plaza Chile',-120,2.2,-141.3,0,4,1,'#1f6b3a','#fff');
+plazaBase(-120,120,0x6f9e47);box(4,1.2,4,0xd8d2c4,-120,0.6,120);box(1,5,1,0xd8d2c4,-120,3.4,120);addCol(-122,118,-118,122,1.2);sign('Plaza Italia',-120,2.2,98.7,0,4,1,'#1f6b3a','#fff');
+bench(-110,112,Math.PI/2);bench(-130,-112,-Math.PI/2);bench(112,-110,0);
+
+/* ---------------- Special buildings ---------------- */
+// Panadería La Cuyanita
+{building(49.5,-50.5,19,17,5.5,3);box(19.5,0.25,3,0xd94f3d,49.5,3.4,-40.8);sign('Panadería La Cuyanita',49.5,4.6,-41.95,0,9,1.4,'#f3e2b8','#8a1538');
+ box(4,1.1,1,0x8a5a36,49.5,0.55,-39.6);addCol(47.5,-40.1,51.5,-39.1);
+ const t=new THREE.Mesh(new THREE.CylinderGeometry(0.22,0.22,0.06,10),mat(0xd8a35a));t.position.set(48.8,1.14,-39.6);scene.add(t);
+}
+// Hotel
+{building(70.5,49.5,19,19,14,2);sign('Hotel Cordillera',70.5,4.5,39.95,0,8,1.4,'#1d1a24','#ffc845');box(4,3,0.2,0x3a3f48,70.5,1.5,39.9);
+ addInt({x:70.5,z:38.6,r:2.8,label:'Entrar al hotel',fn:hotelUse});}
+// Torre Andes (oficina del cliente)
+{building(120,-60,40,40,36,6);sign('Torre Andes · Oficinas',120,5,-39.95,0,10,1.5,'#1d1a24','#ffffff');box(6,3.2,0.2,0x2d3d52,120,1.6,-39.9);}
+// Arepera
+{building(-70.5,50.5,19,17,5,4);box(19.5,0.25,3,0xf0b429,-70.5,3.4,40.8);
+ sign('La Arepa del Pana',-70.5,4.6,41.95,Math.PI,9,1.4,'#f0c419','#1f3fa0');
+ const fl=canvasTex(90,60,(g)=>{g.fillStyle='#f4c430';g.fillRect(0,0,90,20);g.fillStyle='#1f3fa0';g.fillRect(0,20,90,20);g.fillStyle='#cf2b2b';g.fillRect(0,40,90,20);g.fillStyle='#fff';for(let i=0;i<8;i++){const a=Math.PI+i/7*Math.PI;g.beginPath();g.arc(45+Math.cos(a)*14,34+Math.sin(a)*12,1.6,0,TAU);g.fill()}});
+ const f=new THREE.Mesh(new THREE.PlaneGeometry(1.8,1.2),new THREE.MeshLambertMaterial({map:fl,side:THREE.DoubleSide}));f.position.set(-63,3.6,41.6);scene.add(f);
+ box(4,1.1,1,0x2f6fb5,-70.5,0.55,39.6);addCol(-72.5,39.1,-68.5,40.1);}
+
+/* ---------------- Parque General San Martín ---------------- */
+flat(205,286,0x6fa046,-260,0,0.015);
+flat(220,9,0xd9c39a,-268,30,0.045);
+flat(9,120,0xd9c39a,-360,-25,0.046);
+{// Portones del Parque
+ const gx=-162,gz=30,ir=mat(0x16181c),gold=mat(0xc9a13b),st=mat(0xe8e2d4);
+ const gateTex=canvasTex(256,256,(g,w,h)=>{g.clearRect(0,0,w,h);g.strokeStyle='#14161a';g.lineWidth=5;for(let x=10;x<w;x+=18){g.beginPath();g.moveTo(x,h);g.lineTo(x,30);g.stroke();g.fillStyle='#c9a13b';g.beginPath();g.moveTo(x-6,32);g.lineTo(x,14);g.lineTo(x+6,32);g.fill()}g.lineWidth=8;[60,150,240].forEach(y=>{g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke()});g.strokeStyle='#c9a13b';g.lineWidth=4;for(let x=28;x<w;x+=56){g.beginPath();g.arc(x,105,18,0,TAU);g.stroke()}});
+ const gm=new THREE.MeshLambertMaterial({map:gateTex,transparent:true,alphaTest:0.4,side:THREE.DoubleSide});
+ for(const s of [-1,1]){box(2.2,9,2.2,st,gx,4.5,gz+s*6.2);mesh(new THREE.SphereGeometry(0.9,12,8),gold,gx,9.8,gz+s*6.2);addCol(gx-1.1,gz+s*6.2-1.1,gx+1.1,gz+s*6.2+1.1);
+   box(1.6,6,1.6,st,gx,3,gz+s*13);addCol(gx-0.8,gz+s*13-0.8,gx+0.8,gz+s*13+0.8);
+   const side=new THREE.Mesh(new THREE.PlaneGeometry(5,4.5),gm);side.position.set(gx,2.25,gz+s*9.6);side.rotation.y=Math.PI/2;scene.add(side);{const za=gz+s*7.3,zb=gz+s*12.2;addCol(gx-0.2,Math.min(za,zb),gx+0.2,Math.max(za,zb))}
+   const leaf=new THREE.Group();leaf.position.set(gx,0,gz+s*5.1);leaf.rotation.y=Math.PI-s*0.35;scene.add(leaf);const lp=new THREE.Mesh(new THREE.PlaneGeometry(5,6.5),gm);lp.position.set(2.5,3.25,0);leaf.add(lp);}
+ const arch=new THREE.Mesh(new THREE.TorusGeometry(6.2,0.25,8,32,Math.PI),ir);arch.position.set(gx,7.8,gz);arch.rotation.y=Math.PI/2;scene.add(arch);
+ const arch2=new THREE.Mesh(new THREE.TorusGeometry(5.6,0.12,6,32,Math.PI),gold);arch2.position.set(gx,7.8,gz);arch2.rotation.y=Math.PI/2;scene.add(arch2);
+ mesh(new THREE.SphereGeometry(0.8,12,8),gold,gx,14.3,gz);
+ const crest=sign('Parque General San Martín',gx-0.1,10.3,gz,-Math.PI/2,7,1.1,'#16181c','#e3c35a');
+ sign('Parque General San Martín',gx+0.1,10.3,gz,Math.PI/2,7,1.1,'#16181c','#e3c35a');
+ // hedges along park edge
+ for(const [z0,z1] of [[-143,-96],[-84,-36],[-24,15.5],[44.5,84],[96,143]]){box(1.2,1,z1-z0,0x3f7a31,-160,0.5,(z0+z1)/2)}
+}
+// Lago
+{const lx=-270,lz=-20,rx=48,rz=26;
+ const shore=new THREE.Mesh(new THREE.CircleGeometry(1,48),mat(0xd9c39a));shore.rotation.x=-Math.PI/2;shore.scale.set(rx+3,rz+3,1);shore.position.set(lx,0.05,lz);scene.add(shore);
+ const water=new THREE.Mesh(new THREE.CircleGeometry(1,48),new THREE.MeshPhongMaterial({color:0x3f8fb5,shininess:90,specular:0x99ccee}));water.rotation.x=-Math.PI/2;water.scale.set(rx,rz,1);water.position.set(lx,0.08,lz);scene.add(water);
+ ellipses.push({x:lx,z:lz,rx:rx+0.6,rz:rz+0.6});
+ for(let i=0;i<4;i++){const b=new THREE.Group();scene.add(b);box(2.6,0.5,1.1,[0xd94f3d,0xf2f2f2,0x2f6fb5,0xf0b429][i],0,0.3,0,b);const r=makePerson({top:[0x2f8f6b,0x9b3dd9,0xd94f3d,0x333][i],skin:0xd6a77a});r.scale.setScalar(0.8);r.position.y=-0.15;sitPose(r);r.position.y+=0.45;r.rotation.y=Math.PI/2;b.add(r);
+   const ph=i*1.7,rr=0.45+i*0.12;animated.push(tt=>{const a=tt*0.05+ph;b.position.set(lx+Math.cos(a)*rx*rr,0.05+Math.sin(tt*2+i)*0.04,lz+Math.sin(a)*rz*rr);b.rotation.y=-a;r.userData.arms.forEach((m,k)=>m.rotation.x=Math.sin(tt*3)*0.8-0.8)})}
+ sign('Lago del Parque',-222,1.6,-2,-Math.PI/2*0+0.3,4,0.8,'#1f6b3a','#fff');
+ bench(-232,-6,0.4);bench(-300,8,Math.PI);
+}
+for(let i=0;i<260;i++){const x=-170-rnd()*185,z=-138+rnd()*276;if(Math.abs(z-30)<7)continue;if(((x+270)/56)**2+((z+20)/32)**2<1)continue;if(x<-352&&Math.abs(x+360)<7)continue;addTree(x,z,0.9+rnd()*0.5,rnd()<0.3?0x4f7f34:null)}
+
+/* ---------------- Cerro de la Gloria ---------------- */
+{const N=72,S=CERRO.R*2+16;const geo=new THREE.PlaneGeometry(S,S,N,N);geo.rotateX(-Math.PI/2);const p=geo.attributes.position;const col=[];const c=new THREE.Color();
+ for(let i=0;i<p.count;i++){const x=p.getX(i)+CERRO.x,z=p.getZ(i)+CERRO.z,h=getH(x,z);p.setY(i,h>0?h:-0.3);const n=Math.sin(x*0.3)*Math.cos(z*0.27);
+   c.setHex(h<1?0xcdb48a:(n>0.55?0x7b8a4a:0x9c7b55));if(h>36)c.setHex(0xb59b78);col.push(c.r,c.g,c.b)}
+ geo.setAttribute('color',new THREE.Float32BufferAttribute(col,3));geo.computeVertexNormals();
+ const m=new THREE.Mesh(geo,new THREE.MeshLambertMaterial({vertexColors:true,flatShading:true}));m.position.set(CERRO.x,0.005,CERRO.z);m.receiveShadow=true;scene.add(m);
+ // jarilla bushes
+ const bg=new THREE.DodecahedronGeometry(0.9,0);const pts=[];for(let i=0;i<180;i++){const a=rnd()*TAU,r=8+rnd()*(CERRO.R-10);const x=CERRO.x+Math.cos(a)*r,z=CERRO.z+Math.sin(a)*r;pts.push([x,getH(x,z),z,0.6+rnd()*0.9])}
+ const im=new THREE.InstancedMesh(bg,mat(0x6f7f45,{flatShading:true}),pts.length);const o=new THREE.Object3D();pts.forEach(([x,y,z,s],i)=>{o.position.set(x,y+0.3,z);o.scale.setScalar(s);o.updateMatrix();im.setMatrixAt(i,o.matrix)});im.castShadow=true;scene.add(im);
+ sign('Cerro de la Gloria',-354,1.8,36.5,Math.PI/2,4.6,0.9,'#5b4630','#f3e2b8');
+}
+// Monumento al Ejército de los Andes
+{const g=new THREE.Group();g.position.set(CERRO.x,CERRO.H-0.2,CERRO.z);scene.add(g);
+ const st=mat(0xa69984),st2=mat(0x8f8370),br=mat(0x6b4f2a),br2=mat(0x5a4022);
+ mesh(new THREE.CylinderGeometry(9.5,10,3,24),mat(0xcfc6b4),0,-1.2,0,g);
+ box(7,1,11,st2,0,0.8,0,g);box(6,5.5,9,st,0,4.05,0,g);box(4.5,4,6,st,0,8.8,0,g);mesh(new THREE.CylinderGeometry(1.4,2,2.5,8),st2,0,12.05,0,g);box(3,1,3,st2,4.6,0.8,0,g);
+ for(const s of [-1,1]){box(0.3,3.4,7,br2,s*3.05,4.4,0,g);for(let k=-2;k<=2;k++){mesh(new THREE.CapsuleGeometry(0.22,0.9,3,6),br,s*3.25,4.6+((k+5)%2)*0.25,k*1.3,g)}}
+ // horse & rider at the front (facing east, to the city)
+ const h=new THREE.Group();h.position.set(4.6,1.15,0);h.rotation.y=Math.PI/2;g.add(h);
+ box(1.1,1.1,2.8,br,0,1.9,0,h);const nk=box(0.6,1.5,0.7,br,0,2.8,1.3,h);nk.rotation.x=0.55;box(0.5,0.55,1.1,br,0,3.45,1.9,h);
+ for(const [a,b,r] of [[-0.35,1.1,-0.7],[0.35,1.1,-0.2],[-0.35,-1.1,0.2],[0.35,-1.1,0]]){const l=box(0.24,1.5,0.24,br,a,0.9,b,h);l.rotation.x=r}
+ const tl=box(0.2,1.2,0.2,br,0,1.8,-1.6,h);tl.rotation.x=-0.6;
+ mesh(new THREE.CapsuleGeometry(0.3,0.7,3,8),br,0,3.1,-0.1,h);mesh(new THREE.SphereGeometry(0.24,10,8),br,0,3.85,0,h);
+ const sw=box(0.1,1.6,0.1,br,0.35,4.3,0.4,h);sw.rotation.x=-0.6;
+ // La Libertad on top, arms raised with broken chains
+ const L=new THREE.Group();L.position.set(0,13.3,0);g.add(L);
+ mesh(new THREE.CylinderGeometry(0.35,0.9,2.6,10),br,0,1.3,0,L);mesh(new THREE.SphereGeometry(0.32,12,10),br,0,2.95,0,L);
+ for(const s of [-1,1]){const a=box(0.2,1.6,0.2,br,s*0.55,3.3,0,L);a.rotation.z=-s*0.45;
+   for(let k=0;k<3;k++){const t=mesh(new THREE.TorusGeometry(0.16,0.05,6,10),br2,s*(0.95+k*0.12),4.1-k*0.32,0,L);t.rotation.y=k%2?Math.PI/2:0}
+   const w=box(0.15,2.2,1.4,br2,s*0.1,2.2,-0.6,L);w.rotation.x=0.3;w.rotation.z=s*0.5}
+ addCol(CERRO.x-3.5,CERRO.z-5.5,CERRO.x+3.5,CERRO.z+5.5);addCol(CERRO.x+3,CERRO.z-0.9,CERRO.x+6,CERRO.z+0.9);
+ sign('Al Ejército de los Andes',CERRO.x+3.02,CERRO.H+3.4,CERRO.z,Math.PI/2,4.6,0.8,'#5b4630','#f3e2b8');
+}
+
+/* ---------------- Bodega & viñedos ---------------- */
+flat(10,44,0x4b4b52,30,180,0.03);
+flat(240,140,0x9a7350,30,270,0.02);
+{const adobe=mat(0xdcb48a),roof=mat(0xa8442c);
+ building(30,212,26,16,7,1);
+ for(const s of [-1,1]){const r=box(27.5,0.4,9.4,roof,30,8.75,212+s*4.3);r.rotation.x=s*0.36}
+ mesh(new THREE.CircleGeometry(2,16,0,Math.PI),0x4a2e1c,30,3.2,204.06,scene,false);
+ box(4,3.2,0.1,0x4a2e1c,30,1.6,204.05);
+ sign('Bodega Los Plátanos',30,7.2,203.7,0,10,1.4,'#5a1028','#f3e2b8');
+ for(let i=0;i<6;i++){const b=mesh(new THREE.CylinderGeometry(0.75,0.75,1.6,14),0x7a4a2a,20+i*1.8+(i>2?11:0),0.8,203);b.rotation.z=0;
+   mesh(new THREE.TorusGeometry(0.76,0.05,4,16),0x333333,b.position.x,0.4,203,scene,false).rotation.x=Math.PI/2;mesh(new THREE.TorusGeometry(0.76,0.05,4,16),0x333333,b.position.x,1.2,203,scene,false).rotation.x=Math.PI/2;}
+ addCol(19,202.2,25,203.8);addCol(35.6,202.2,40.8,203.8);
+ box(3,1,1,0x6b4423,30,0.5,198.6);addCol(28.5,198.1,31.5,199.1);
+ for(let i=0;i<3;i++){const gl=new THREE.Group();gl.position.set(29+i,1,198.6);scene.add(gl);mesh(new THREE.CylinderGeometry(0.05,0.03,0.14,8),new THREE.MeshLambertMaterial({color:0x5a1028,transparent:true,opacity:0.9}),0,0.12,0,gl,false);mesh(new THREE.CylinderGeometry(0.01,0.01,0.1,4),0xdddddd,0,0.03,0,gl,false)}
+ // vine rows
+ const rows=[];for(let z=226;z<=332;z+=3.6)rows.push(z);
+ const vm=mat(0x4f8a3a,{flatShading:true}),pm=mat(0x6b5440);
+ const vg=new THREE.BoxGeometry(1,1.3,0.9);const im=new THREE.InstancedMesh(vg,vm,rows.length*2);const o=new THREE.Object3D();let k=0;
+ for(const z of rows)for(const [x0,x1] of [[-88,26],[34,148]]){o.position.set((x0+x1)/2,0.95,z);o.scale.set(x1-x0,1,1);o.updateMatrix();im.setMatrixAt(k++,o.matrix)}
+ im.castShadow=true;im.receiveShadow=true;scene.add(im);
+ const grapes=[];for(const z of rows)for(let x=-86;x<148;x+=3.2){if(Math.abs(x-30)<4)continue;if(rnd()<0.6)grapes.push([x,0.55,z+0.48])}
+ const gi=new THREE.InstancedMesh(new THREE.SphereGeometry(0.16,6,5),mat(0x3d1a4a),grapes.length);grapes.forEach((p,i)=>{o.position.set(...p);o.scale.set(1,1.4,1);o.updateMatrix();gi.setMatrixAt(i,o.matrix)});scene.add(gi);
+ for(const z of rows){addCol(-88,z-0.45,26,z+0.45,1.5);addCol(34,z-0.45,148,z+0.45,1.5)}
+ flat(8,110,0xb08a62,30,278,0.03);
+}
+
+/* ---------------- Andes & precordillera ---------------- */
+{const mm=new THREE.MeshLambertMaterial({vertexColors:true,flatShading:true});
+ function mountain(x,z,r,h,snowAt,base=0x8c7a6b){const g=new THREE.ConeGeometry(r,h,9,4);const p=g.attributes.position;const c=new THREE.Color(),cols=[];
+   for(let i=0;i<p.count;i++){const y=p.getY(i);if(y<h/2-1){p.setX(i,p.getX(i)*(0.8+rnd()*0.4));p.setZ(i,p.getZ(i)*(0.8+rnd()*0.4));p.setY(i,y+(rnd()-0.5)*h*0.08)}}
+   g.computeVertexNormals();const nonIdx=g.toNonIndexed();const q=nonIdx.attributes.position;
+   for(let i=0;i<q.count;i+=3){const y=(q.getY(i)+q.getY(i+1)+q.getY(i+2))/3+h/2;c.setHex(y>h*snowAt?0xf4f6fb:(y>h*(snowAt-0.15)?0xb0a79c:base));for(let k=0;k<3;k++)cols.push(c.r,c.g,c.b)}
+   nonIdx.setAttribute('color',new THREE.Float32BufferAttribute(cols,3));nonIdx.computeVertexNormals();const m=new THREE.Mesh(nonIdx,mm);m.position.set(x,h/2-4,z);m.rotation.y=rnd()*TAU;scene.add(m);return m}
+ mountain(-1500,-300,430,720,0.55,0x7f6f63);
+ for(let i=0;i<46;i++){const z=-1700+i*75+rnd()*40;if(Math.abs(z+300)<160&&rnd()<0.6)continue;mountain(-1100-rnd()*650,z,180+rnd()*200,240+rnd()*300,0.62+rnd()*0.12)}
+ for(let i=0;i<30;i++){const z=-800+i*55+rnd()*30;mountain(-640-rnd()*230,z,80+rnd()*90,60+rnd()*90,2,0x9c7f5e)}
+ for(let i=0;i<12;i++){mountain(-560-rnd()*60,-400+i*70+rnd()*30,50+rnd()*40,25+rnd()*30,2,0xa88b66)}
+}
+
+/* ---------------- instanced trees build ---------------- */
+{const tg=new THREE.CylinderGeometry(0.2,0.3,4.8,6);tg.translate(0,2.4,0);const cg=new THREE.IcosahedronGeometry(2.5,0);cg.translate(0,6.4,0);
+ const ti=new THREE.InstancedMesh(tg,mat(0x7a6650),trees.length),ci=new THREE.InstancedMesh(cg,new THREE.MeshLambertMaterial({color:0xffffff,flatShading:true}),trees.length);
+ const o=new THREE.Object3D(),c=new THREE.Color();
+ trees.forEach(([x,z,s,col],i)=>{o.position.set(x,getH(x,z),z);o.rotation.y=rnd()*TAU;o.scale.set(s,s*(0.9+rnd()*0.25),s);o.updateMatrix();ti.setMatrixAt(i,o.matrix);ci.setMatrixAt(i,o.matrix);c.setHex(col||0x5f9440);c.offsetHSL((rnd()-0.5)*0.04,0,(rnd()-0.5)*0.08);ci.setColorAt(i,c)});
+ ti.castShadow=ci.castShadow=true;ci.receiveShadow=true;scene.add(ti,ci);}
+
+/* ---------------- cars ---------------- */
+const cars=[];
+{const cc=[0xd94f3d,0xf2f2f2,0x2f6fb5,0x333840,0xf0b429,0x8a9aa8,0x2f8f6b,0xb5b5b5];
+ const lanesX=[-150,-90,30,90,150],lanesZ=ST;let n=0;
+ for(let i=0;i<16;i++){const g=new THREE.Group();const c=cc[i%cc.length];box(4.2,0.9,1.9,c,0,0.75,0,g);box(2.3,0.75,1.7,c,-0.2,1.55,0,g);box(2.32,0.55,1.72,0x2b3b4b,-0.2,1.55,0,g,false);
+   for(const [a,b] of [[-1.3,-0.95],[1.3,-0.95],[-1.3,0.95],[1.3,0.95]]){const w=mesh(new THREE.CylinderGeometry(0.38,0.38,0.3,10),0x111111,a,0.38,b,g);w.rotation.x=Math.PI/2}
+   box(0.05,0.25,1.4,0xfff3b0,2.11,0.85,0,g,false);scene.add(g);
+   const horiz=i%2===0;const line=horiz?lanesX[(i>>1)%lanesX.length]:lanesZ[(i>>1)%lanesZ.length];const dir=(i>>2)%2?1:-1;
+   cars.push({g,horiz,line,dir,t:-150+rnd()*300,v:9+rnd()*5,stop:0,honk:0});}}
+function updateCars(dt){for(const c of cars){
+  const lat=c.line+c.dir*2.5*(c.horiz?1:-1);
+  let px=P.x,pz=P.z;const along=c.horiz?px:pz,plat=c.horiz?pz:px;
+  const ahead=(along-c.t)*c.dir;const blocked=ahead>0&&ahead<8&&Math.abs(plat-lat)<1.8;
+  c.cur=lerp(c.cur||c.v,blocked?0:c.v,Math.min(1,dt*(blocked?6:1.5)));
+  if(blocked&&c.honk<=0&&running){honk();c.honk=4}c.honk-=dt;
+  c.t+=c.dir*c.cur*dt;if(c.t>165)c.t=-165;if(c.t<-165)c.t=165;
+  if(c.horiz){c.g.position.set(c.t,0,lat);c.g.rotation.y=c.dir>0?0:Math.PI}else{c.g.position.set(lat,0,c.t);c.g.rotation.y=c.dir>0?-Math.PI/2:Math.PI/2}
+  const dx=P.x-c.g.position.x,dz=P.z-c.g.position.z,d=Math.hypot(dx,dz);if(d<2.2&&d>0.01){P.x=c.g.position.x+dx/d*2.2;P.z=c.g.position.z+dz/d*2.2}
+}}
+
+/* ---------------- bus stops (fast travel) ---------------- */
+const STOPS=[{n:'Centro · Plaza Independencia',x:24,z:-12},{n:'Arístides Villanueva',x:-100,z:37},{n:'Portones del Parque',x:-152,z:37.5},{n:'Base del Cerro de la Gloria',x:-345,z:37},{n:'Bodega Los Plátanos',x:40,z:192}];
+for(const s of STOPS){box(0.15,2.6,0.15,0x2a2d33,s.x,1.3,s.z);const sg=sign('P',s.x,2.6,s.z,Math.PI/4,0.8,0.8,'#1f4fa0','#fff');box(3,0.1,1.4,0x2f6fb5,s.x+1.6,2.5,s.z);box(0.08,2.5,1.2,0x99aabb,s.x+3,1.25,s.z,scene,false);
+ addInt({x:s.x+1,z:s.z,r:2.6,label:'Tomar el colectivo',fn:()=>busUse(s)})}
+
+/* ---------------- NPCs ---------------- */
+npc('Don Hugo',12,4.5,-Math.PI/2,{top:0x7a5a3a,bottom:0x4a4a4a,hair:0xdcdcdc,skin:0xd2a07a,belly:1,mustache:1,hat:0x3a2a1a},talkHugo,true);
+{const h=npcs[0].p;const gourd=mesh(new THREE.SphereGeometry(0.07,10,8),0x6b4423,0.1,-0.55,0.12,h.userData.arms[1],false);mesh(new THREE.CylinderGeometry(0.008,0.008,0.14,4),0xc0c0c0,0.1,-0.47,0.12,h.userData.arms[1],false);h.userData.arms[1].rotation.x=-0.9;
+ mesh(new THREE.CylinderGeometry(0.09,0.09,0.38,10),0x2f6fb5,12,0.75,5.4);}
+npc('Doña Marta',49.5,-40.9,0,{top:0xf2f2f2,bottom:0x3a3a5a,hair:0x6b4a2a,skin:0xe0b28a,long:1},talkMarta);
+npc('Carlos',-70.5,40.9,Math.PI,{top:0xf0b429,bottom:0x1f3fa0,hair:0x1a1410,skin:0xb98058,cap:0xcf2b2b},talkCarlos);
+npc('Valentina',30,200,Math.PI,{top:0x5a1028,bottom:0x1d1a24,hair:0x3a2416,skin:0xe6bb94,long:1},talkValen);
+npc('Guía Rodolfo',CERRO.x+8,CERRO.z+7,Math.PI*0.75,{top:0x4f6b3a,bottom:0x6b5a3a,hair:0x2a2a2a,skin:0xc99a70,hat:0xb59b6a},talkRodolfo);
+npc('Doña Carmen',127,113,-0.6,{top:0xd94f8a,bottom:0x2b3a55,hair:0x8a5a2a,skin:0xf0c8a0,long:1},talkLucia);
+npc('Mati',-236,10,-1.2,{top:0x2f8f6b,bottom:0x222,hair:0x3a2416,skin:0xd6a77a,cap:0x222},talkKevin);
+npc('Don Tito',-24,-46,Math.PI/2,{top:0x8a9aa8,bottom:0x3a3a3a,hair:0xbdbdbd,skin:0xc99a70,bald:1,mustache:1},talkTito);
+npc('Recepcionista',120,-38.6,0,{top:0x1d1a24,bottom:0x1d1a24,hair:0x1a1410,skin:0xe0b28a,long:1},talkRecep);
+
+// Mendocinos con misión
+npc('Enzo',-114,-113,Math.PI*0.75,{top:0x2a2f3a,bottom:0x2b3a55,hair:0x1f1611,skin:0xd2a07a},talkEnzo);
+npc('Julieta',82,-25.6,0,{top:0xe07a5f,bottom:0x2b3a55,hair:0x5a3418,skin:0xe6bb94,long:1},talkJulieta);
+npc('Celes',113,127,2.4,{top:0xf2cc8f,bottom:0x3d405b,hair:0x15100c,skin:0xd9a882,long:1},talkCeles);
+npc('Lu',113,-113,-0.8,{top:0x7b2cbf,bottom:0x7b2cbf,hair:0x9a6b3a,skin:0xf0c8a0,long:1,crown:1},talkLu);
+npc('Neri',-155,20,-Math.PI/2,{top:0x00a6a6,bottom:0x222,hair:0x2a1d14,skin:0xc99a70,cap:0xf2f2f2},talkNeri);
+npc('Nico',-118,24,0,{top:0x3d405b,bottom:0x2b2b2b,hair:0x3a2416,skin:0xd6a77a,mustache:1},talkNico);
+// Compañeros de viaje
+npc('Arcu',77,38.6,Math.PI,{top:0xf4d35e,bottom:0x2b3a55,hair:0x15100c,skin:0xb98058,cap:0x1f3fa0},talkArcu);
+npc('Kevo',-217.5,-16,Math.PI/2,{top:0xee6c4d,bottom:0x2b2b2b,hair:0x15100c,skin:0xa8714c},talkKevo);
+npc('Bruno',17,-17,-Math.PI*0.25,{top:0x2a9d8f,bottom:0x3a3a3a,hair:0x2a1d14,skin:0xd2a07a,belly:1,glasses:1},talkBruno);
+// objetos de misión
+const THERMOS=[-110,112];
+const thermos=new THREE.Group();thermos.position.set(THERMOS[0],0.56,THERMOS[1]);scene.add(thermos);
+mesh(new THREE.CylinderGeometry(0.09,0.09,0.38,12),0x2f8f4f,0,0.19,0,thermos);mesh(new THREE.CylinderGeometry(0.06,0.07,0.08,10),0x1d1a24,0,0.42,0,thermos);
+const ringM=new THREE.MeshBasicMaterial({color:0xffc845,transparent:true,opacity:0.55,depthWrite:false});
+const thRing=new THREE.Mesh(new THREE.RingGeometry(0.5,0.65,24),ringM);thRing.rotation.x=-Math.PI/2;thRing.position.set(THERMOS[0],0.08,THERMOS[1]+1.4);scene.add(thRing);
+addInt({x:THERMOS[0],z:THERMOS[1]+0.8,r:2.4,label:'Agarrar el termo de Julieta',cond:()=>st('julieta')===1,fn:async()=>{S.st.julieta=2;save();sfx.pop();await talk('José','¡El termo de Julieta! Verde, con stickers y medio abollado. Tiene que ser este.')}});
+const GR=[[90,-100],[30,75],[-60,-30],[-150,-60],[150,40]];
+const grapes=GR.map(([x,z])=>{const g=new THREE.Group();g.position.set(x,1,z);scene.add(g);
+  for(const [a,b,c] of [[0,0,0],[0.12,0.05,0],[-0.12,0.05,0],[0.06,-0.12,0.05],[-0.06,-0.12,0.05],[0,-0.24,0],[0,0.1,0.1],[0,0.1,-0.1]])mesh(new THREE.SphereGeometry(0.1,8,6),0x5b1a6e,a,b,c,g);
+  mesh(new THREE.CylinderGeometry(0.015,0.015,0.18,4),0x4f8a3a,0,0.22,0,g);const lf=box(0.2,0.01,0.14,0x4f8a3a,0.09,0.24,0,g);lf.rotation.z=0.4;
+  const r=new THREE.Mesh(new THREE.RingGeometry(0.6,0.78,24),ringM);r.rotation.x=-Math.PI/2;r.position.set(x,0.06,z);scene.add(r);g.userData.ring=r;return g});
+animated.push(tt=>{const lu=st('lu')===1;grapes.forEach((g,i)=>{const v=lu&&!S.grapes.includes(i);g.visible=g.userData.ring.visible=v;g.rotation.y=tt*1.5;g.position.y=1+Math.sin(tt*2+i)*0.15});
+  const t1=st('julieta')===1;thRing.visible=t1;thermos.visible=st('julieta')<2&&!S.done.has('julieta');thRing.scale.setScalar(1+Math.sin(tt*3)*0.08)});
+// ambient people (silent)
+for(const [x,z,ry,o] of [[-4,11.9,Math.PI,{top:0xd94f3d}],[-11.9,-4,Math.PI/2,{top:0x3d6fd9,long:1,hair:0x6b3a1a}],[-90,24,0,{top:0x9b3dd9}],[-96,24,0.3,{top:0x2f8f6b,long:1}],[-130,36,Math.PI,{top:0xf0b429}],[100,-30,1,{top:0x3366aa}],[80,-28,-2,{top:0xd94f8a,long:1}],[-200,32,2,{top:0xd94f3d,cap:0x2f6fb5}]]){const p=makePerson(Object.assign({skin:[0xd6a77a,0xe6bb94,0xb98058][Math.floor(rnd()*3)]},o));p.position.set(x,0,z);p.rotation.y=ry;scene.add(p);addCol(x-0.3,z-0.3,x+0.3,z+0.3,2);
+  if(Math.abs(x)<14&&Math.abs(z)<14)sitPose(p);npcs.push({p,ry,amb:1});}
+
+/* ---------------- missions ---------------- */
+const MIS=[
+ {id:'tortitas',t:'Tortitas para el mate',d:'Comprá tortitas en la Panadería La Cuyanita, en la Peatonal Sarmiento. Ojo: cierra a la siesta.',k:'talk',p:[49.5,-40.9]},
+ {id:'mate',t:'Un mate en la plaza',d:'Don Hugo convida mate en Plaza Independencia. Aprendé las reglas.',k:'talk',p:[12,4.5]},
+ {id:'foto_fuente',t:'Foto: la fuente',d:'Sacale una foto a la fuente de Plaza Independencia.',k:'foto',p:[0,0]},
+ {id:'foto_espana',t:'Foto: azulejos de Plaza España',d:'Fotografiá el mural de azulejos de Plaza España.',k:'foto',p:[120,107]},
+ {id:'arepa',t:'Sabor a casa',d:'Dicen que un venezolano tiene una arepera en la calle Arístides Villanueva.',k:'talk',p:[-70.5,40.9]},
+ {id:'foto_portones',t:'Foto: Portones del Parque',d:'Fotografiá los Portones del Parque General San Martín.',k:'foto',p:[-162,30]},
+ {id:'foto_lago',t:'Foto: el Lago del Parque',d:'Sacale una foto al lago con los botes.',k:'foto',p:[-270,-20]},
+ {id:'cerro',t:'Subir al Cerro de la Gloria',d:'Llegá a la cima del Cerro de la Gloria, al oeste del parque.',k:'lugar',p:[CERRO.x,CERRO.z]},
+ {id:'foto_monumento',t:'Foto: Ejército de los Andes',d:'Fotografiá el monumento de la cima del cerro.',k:'foto',p:[CERRO.x+14,CERRO.z]},
+ {id:'foto_aconcagua',t:'Foto: el Aconcagua',d:'Desde la cima del cerro, mirá al oeste y fotografiá el Aconcagua. Usá zoom.',k:'foto',p:[CERRO.x-8,CERRO.z-4]},
+ {id:'malbec',t:'Cata de Malbec',d:'Bajá por la calle hacia el sur hasta la Bodega Los Plátanos y hacé la cata con Valentina.',k:'talk',p:[30,200]},
+ {id:'foto_vinedo',t:'Foto: viñedos y cordillera',d:'Fotografiá los viñedos de la bodega.',k:'foto',p:[30,236]},
+ {id:'enzo',g:'m',t:'El examen de Enzo',d:'Enzo, en Plaza Chile, quiere ver cuánto sabés de Mendoza.',k:'talk',p:()=>NPCPOS.Enzo},
+ {id:'julieta',g:'m',t:'El termo de Julieta',d:'Julieta anda desesperada en la Peatonal Sarmiento.',sd:[,'Buscá el termo de Julieta en un banco de Plaza Italia.','Devolvele el termo a Julieta, en la Peatonal Sarmiento.'],k:'talk',p:()=>st('julieta')===1?THERMOS:NPCPOS.Julieta},
+ {id:'celes',g:'m',t:'Un atardecer para Celes',d:'Celes, en Plaza España, necesita un fotógrafo.',sd:[,'Entre las 18:30 y las 20:30, fotografiá el atardecer mirando al oeste.'],k:'foto',p:()=>st('celes')?null:NPCPOS.Celes},
+ {id:'lu',g:'m',t:'Uvas para la reina',d:'Lu, candidata a Reina de la Vendimia, te necesita en Plaza San Martín.',sd:[,'Juntá los 5 racimos de uva que se le cayeron a Lu por las calles del centro.','Llevale los racimos a Lu, en Plaza San Martín.'],k:'talk',p:()=>st('lu')===1?nearestGrape():NPCPOS.Lu},
+ {id:'neri',g:'m',t:'El desafío de Neri',d:'Neri te espera frente a los Portones del Parque con un desafío.',sd:[,'¡Carrera! Llegá a la cima del Cerro de la Gloria antes de que se acabe el tiempo.'],k:'lugar',p:()=>st('neri')===1?[CERRO.x,CERRO.z]:NPCPOS.Neri},
+ {id:'nico',g:'m',t:'Villanueva de noche',d:'Nico anda por la calle Arístides Villanueva.',sd:[,'Volvé a ver a Nico en Villanueva de noche, después de las 21. El hotel te deja descansar hasta esa hora.'],k:'talk',p:()=>NPCPOS.Nico},
+ {id:'arcu',g:'c',t:'El pendrive de Arcu',d:'Tu compañero Arcu te busca en la puerta del hotel.',sd:[,'Buscá el pendrive de Arcu en la recepción de Torre Andes.','Llevale el pendrive a Arcu, en la puerta del hotel.'],k:'talk',p:()=>st('arcu')===1?NPCPOS.Recepcionista:NPCPOS.Arcu},
+ {id:'kevo',g:'c',t:'La foto de Kevo',d:'Kevo está en el Lago del Parque y quiere pedirte algo.',sd:[,'Sacale una foto a Kevo con el lago de fondo.'],k:'foto',p:()=>NPCPOS.Kevo},
+ {id:'bruno',g:'c',t:'Un Malbec para la mamá de Bruno',d:'Bruno te espera en una esquina de Plaza Independencia.',sd:[,'Conseguí una botella de Malbec en la Bodega Los Plátanos: hablá con Valentina.','Llevale el Malbec a Bruno, en Plaza Independencia.'],k:'talk',p:()=>st('bruno')===1?NPCPOS.Valentina:NPCPOS.Bruno},
+];
+const st=id=>S.st[id]||0, mpos=m=>typeof m.p==='function'?m.p():m.p, mdesc=m=>(m.sd&&m.sd[st(m.id)])||m.d;
+function nearestGrape(){let b=null,bd=1e9;GR.forEach((g,i)=>{if(S.grapes.includes(i))return;const d=Math.hypot(g[0]-P.x,g[1]-P.z);if(d<bd){bd=d;b=g}});return b||NPCPOS.Lu}
+const ACH=[{id:'acequia',t:'Bautismo cuyano',d:'Meter una pata en la acequia.'},{id:'siesta',t:'Siesta sagrada',d:'Dormir la siesta en un banco.'},{id:'zonda',t:'Sobreviviente del Zonda',d:'Aguantar el viento Zonda.'},{id:'temblor',t:'Fue un temblorcito',d:'Vivir tu primer temblor mendocino.'},{id:'cliente',t:'Al menos lo intentaste',d:'Pasar por la oficina del cliente.'}];
+const PHOTO={
+ foto_fuente:{p:[0,2,0],max:45,size:5,cap:'La fuente de Plaza Independencia',say:'¡Quedó brutal! Esta va directo pa\'l estado de WhatsApp.'},
+ foto_espana:{p:[120,2.6,107.6],max:40,size:7,cap:'Azulejos de Plaza España',say:'Qué belleza esos azulejos, chamo. Parece Sevilla, pero con plátanos.'},
+ foto_portones:{p:[-162,6,30],max:75,size:9,cap:'Portones del Parque San Martín',say:'Esos portones son más elegantes que mi jefe en reunión de directorio.'},
+ foto_lago:{p:[-270,0.5,-20],max:95,size:32,cap:'El Lago del Parque',say:'Botecitos, sol y cerro de fondo. Esto no es trabajo, esto es vida.'},
+ foto_monumento:{p:[CERRO.x,CERRO.H+9,CERRO.z],max:75,size:8,cap:'Monumento al Ejército de los Andes',say:'Desde aquí salió el cruce de los Andes. Se me pone la piel de gallina, vale.'},
+ foto_aconcagua:{p:[-1500,430,-300],max:6000,size:260,cap:'El Aconcagua, techo de América',cond:()=>P.y>30,fail:'Desde aquí abajo no se ve bien. Tengo que subir al Cerro de la Gloria.',say:'6.961 metros. ¡En Tinaquillo no tenemos nada ni parecido, chamo!'},
+ foto_vinedo:{p:[30,1,276],max:95,size:45,cap:'Viñedos con la cordillera de fondo',say:'Si mi jefe ve esta foto me despide. Vale la pena.'},
+};
+const S={st:{},grapes:[],done:new Set(),ach:new Set(),min:9*60+30,track:'tortitas',photos:[],shots:0,play:0,zonda:0,quake:0,ended:0,boss:0};
+const P={x:66,z:38,y:0,vy:0,ground:true,face:Math.PI,speed:0,phase:0,inWater:false};
+let yaw=Math.PI/2+0.4,pitch=0.3,dist=7,pp=0.1,zoom=1;
+let running=false,photoMode=false,dlgOpen=false,modal=null,fadeBusy=false,busy=false,jumpReq=false,runToggle=false;
+let zondaT=0,quakeT=0,wasWater=false,raceT=0;
+const keys={},hinted=new Set();
+
+/* ---------------- audio ---------------- */
+let AC=null;
+function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state==='suspended')AC.resume().catch(()=>{});return AC}
+function tone(f,d,type='sine',v=0.15,delay=0){const a=ac();if(!a)return;const t=a.currentTime+delay,o=a.createOscillator(),g=a.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(v,t+0.01);g.gain.exponentialRampToValueAtTime(0.0001,t+d);o.connect(g).connect(a.destination);o.start(t);o.stop(t+d+0.05)}
+function noise(d,v=0.3,freq=1200){const a=ac();if(!a)return;const b=a.createBuffer(1,Math.floor(a.sampleRate*d),a.sampleRate),ch=b.getChannelData(0);for(let i=0;i<ch.length;i++)ch[i]=(Math.random()*2-1)*(1-i/ch.length);const s=a.createBufferSource();s.buffer=b;const f=a.createBiquadFilter();f.type='bandpass';f.frequency.value=freq;const g=a.createGain();g.gain.value=v;s.connect(f).connect(g).connect(a.destination);s.start()}
+const sfx={shutter:()=>{noise(0.07,0.6,3200);setTimeout(()=>noise(0.05,0.4,1800),80)},win:()=>[523,659,784,1046].forEach((f,i)=>tone(f,0.28,'triangle',0.12,i*0.09)),splash:()=>noise(0.5,0.6,600),pop:()=>tone(620,0.06,'sine',0.05),phone:()=>{tone(880,0.12,'square',0.04);tone(1175,0.14,'square',0.04,0.16)},rumble:()=>noise(3,0.7,80)};
+function honk(){tone(330,0.25,'sawtooth',0.035);tone(415,0.25,'sawtooth',0.03)}
+
+/* ---------------- time ---------------- */
+const hour=()=>(S.min/60)%24, day=()=>Math.floor(S.min/1440)+1;
+const siesta=()=>{const h=hour();return h>=13.5&&h<17};
+const dayStart=()=>Math.floor(S.min/1440)*1440;
+
+/* ---------------- UI helpers ---------------- */
+function toast(html,win,ms=4500){const d=document.createElement('div');d.className='toast'+(win?' win':'');d.innerHTML=html;$('toasts').appendChild(d);setTimeout(()=>d.remove(),ms);while($('toasts').children.length>3)$('toasts').firstChild.remove()}
+let phT;function phone(msg,who='Jefe · Ing. Ramírez'){$('phW').textContent=who;$('phM').textContent=msg;$('phone').classList.add('on');sfx.phone();clearTimeout(phT);phT=setTimeout(()=>$('phone').classList.remove('on'),9000)}
+$('phone').onclick=()=>$('phone').classList.remove('on');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+async function fadeTo(t=''){fadeBusy=true;$('fadeT').textContent=t;$('fade').style.opacity=1;await sleep(900)}
+async function fadeOut(){await sleep(500);$('fade').style.opacity=0;await sleep(400);fadeBusy=false}
+
+/* ---------------- dialog ---------------- */
+let dRes=null,dTyping=null,dFull='',dOpts=null;
+function openDlg(w,t,opts){return new Promise(res=>{dlgOpen=true;$('dlg').hidden=false;$('prompt').hidden=true;const W=$('dW');W.textContent=w;W.className='who'+(w==='José'?' jose':'');dFull=t;const T=$('dT');T.textContent='';let i=0;clearInterval(dTyping);dOpts=opts;$('dC').innerHTML='';$('dN').hidden=!!opts;dRes=res;sfx.pop();
+  dTyping=setInterval(()=>{i+=2;T.textContent=dFull.slice(0,i);if(i>=dFull.length){clearInterval(dTyping);dTyping=null;showOpts()}},16)})}
+function showOpts(){if(!dOpts)return;const C=$('dC');C.innerHTML='';dOpts.forEach((o,i)=>{const b=document.createElement('button');b.textContent=(i+1)+'. '+o;b.addEventListener('pointerdown',e=>e.stopPropagation());b.onclick=e=>{e.stopPropagation();pick(i)};C.appendChild(b)})}
+function pick(i){if(!dRes||!dOpts||dTyping)return;const r=dRes;dRes=null;dOpts=null;$('dC').innerHTML='';r(i)}
+function advance(){if(!dlgOpen)return;if(dTyping){clearInterval(dTyping);dTyping=null;$('dT').textContent=dFull;showOpts();return}if(dOpts)return;if(dRes){const r=dRes;dRes=null;r()}}
+const talk=(w,t)=>openDlg(w,t,null), choose=(w,t,o)=>openDlg(w,t,o);
+function closeDlg(){dlgOpen=false;$('dlg').hidden=true}
+$('dlg').addEventListener('pointerdown',e=>{e.stopPropagation();if(e.target.tagName!=='BUTTON')advance()});
+
+/* ---------------- conversations ---------------- */
+async function talkHugo(){
+  if(S.done.has('mate')){await talk('Don Hugo','¿Otro matecito, venezolano? Ya sabés: el "gracias" va al final, cuando no querís más.');return}
+  await talk('Don Hugo','¡Buenas, m\'hijo! ¿Y vos de dónde sois? Tenís cara de no haber tomado nunca un mate cuyano.');
+  await talk('José','¡Épale, señor! Soy de Tinaquillo, en Cojedes, Venezuela. Vine por trabajo… más o menos.');
+  await talk('Don Hugo','Tomá, este es con peperina. Se toma todo, hasta que haga ruidito, y se lo devolvés al cebador.');
+  const v=await choose('José','(José toma hasta que suena la bombilla. ¿Y ahora?)',['"¡Gracias, pana!"','Devolverlo sin decir nada','"¿Tiene azúcar?"']);
+  if(v===0){await talk('Don Hugo','¿Gracias? ¡Uh, entonces ya no querís más! Acá el gracias es para cortar la ronda.');await talk('José','Chamo, ¿en serio? Nadie me avisó, vale. Me quedé con sed.')}
+  else if(v===1){await talk('Don Hugo','¡Eso! Aprendís rápido vos. Ahí va otro.');await talk('José','Qué fino. Amargo, pero fino.')}
+  else{await talk('Don Hugo','¿Azúcar? Bueno… hay gente pa\' todo. No te juzgo. Un poquito sí.');await talk('José','En Venezuela le echamos azúcar a todo, señor. Hasta al jugo de caña.')}
+  await talk('Don Hugo','Y ojo con las acequias, que de noche no se ven. Todo turista termina con una pata adentro.');
+  closeDlg();complete('mate');
+}
+async function talkMarta(){
+  const h=hour();
+  if(siesta()||h<7||h>=21){
+    await talk('Cartel','CERRADO. Atendemos de 7 a 13:30 y de 17 a 21 hs.');
+    await talk('José',siesta()?'¿Cerrado a esta hora? ¡En Tinaquillo a esta hora está todo abierto! Ah, verdad… es la siesta. Me toca esperar, o echarme en un banco como los locales.':'Cerrado. Toca volver de día.');
+    closeDlg();if(siesta())toast('Tip: en cualquier banco de plaza podés dormir la siesta [E]');return}
+  if(S.done.has('tortitas')){await talk('Doña Marta','¿Volviste, corazón? Las tortitas se terminan rápido, eh. Llevate unas semitas también.');return}
+  await talk('Doña Marta','¡Hola, corazón! ¿Qué andái buscando?');
+  const v=await choose('José','Mmm, a ver…',['Una docena de tortitas mendocinas','¿Tienen arepas?']);
+  if(v===1){await talk('Doña Marta','¿Arepas? No, mi amor. Acá tortitas, sopaipillas y semitas. Pero en Villanueva hay un chico venezolano que las hace.');await talk('José','¡Anotado! Bueno, deme una docena de tortitas entonces.')}
+  await talk('Doña Marta','Tomá, recién salidas. Con grasa, como debe ser. Pa\' acompañar el mate.');
+  await talk('José','Esto huele a gloria. ¡Burda de buenas!');
+  closeDlg();complete('tortitas');
+}
+async function talkCarlos(){
+  if(S.done.has('arepa')){await talk('Carlos','¡Mi pana! ¿Otra reina pepiada? Para ti siempre hay.');return}
+  await talk('Carlos','¡Épale, mi pana! Ese acento es venezolano, no me lo niegues. ¿De dónde eres?');
+  await talk('José','¡De Tinaquillo, Cojedes! ¿Y tú? ¿Un venezolano con arepera en Mendoza?');
+  await talk('Carlos','¿De Tinaquillo? ¡Mi abuela es de San Carlos, casi vecinos!');
+  await talk('Carlos','Somos un montón, hermano. Tomá, una reina pepiada. Invita la casa.');
+  const v=await choose('José','(José muerde la arepa y casi llora)',['"Sabe a mi casa, chamo"','"¿Qué tengo que saber para sobrevivir aquí?"']);
+  if(v===1)await talk('Carlos','Tres cosas: acá dicen "¿cómo andái?" y "vos sois". A la siesta no se molesta a nadie. Y el Malbec no se discute.');
+  else await talk('Carlos','Así me pasó a mí el primer día. Después te acostumbrás al mate y a la siesta, vas a ver.');
+  await talk('Carlos','Si te gusta el vino, bajá hacia el sur, a la bodega. Preguntá por Valentina, decile que vas de mi parte.');
+  closeDlg();complete('arepa');
+}
+async function talkValen(){
+  if(st('bruno')===1){await talk('Valentina','¿Una botella para la mamá de un amigo venezolano? Llevate este Malbec reserva, con moño y todo.');S.st.bruno=2;save();toast('Conseguiste el Malbec para Bruno');if(S.done.has('malbec'))return;await talk('Valentina','Y ya que estás, ¿hacemos la cata?')}
+  if(S.done.has('malbec')){await talk('Valentina','¿Te sirvo otra copa? Ah no, que después tenís que caminar hasta el centro.');return}
+  await talk('Valentina','¡Bienvenido a Bodega Los Plátanos! ¿Venís a la cata? Primero, una preguntita para ver si te ganaste la copa.');
+  let ok=false;
+  while(!ok){const v=await choose('Valentina','¿Cuál es la cepa emblema de Mendoza?',['Cabernet Sauvignon','Malbec','Merlot']);
+    if(v===1){ok=true;await talk('Valentina','¡Exacto! El Malbec llegó de Francia y acá encontró su lugar: sol, altura y agua de deshielo.')}
+    else await talk('Valentina','Mmm, rico, pero no. Pensá en lo que pide todo el mundo cuando dice "vino argentino".')}
+  ok=false;
+  while(!ok){const v=await choose('Valentina','Última: ¿cómo se llama la gran fiesta del vino que hacemos en Mendoza a fin de verano?',['Fiesta Nacional de la Vendimia','Oktoberfest','Carnaval del Vino']);
+    if(v===0){ok=true;await talk('Valentina','¡Muy bien! Hay desfile, elección de la Reina y un espectáculo en el teatro griego del parque.')}
+    else await talk('Valentina','Nooo. Es la Vendimia, cuando se cosecha la uva. Probá de nuevo.')}
+  await talk('José','(Prueba el Malbec) …Señorita, esto es una nota musical. Mi jefe nunca va a saber de esto.');
+  closeDlg();complete('malbec');
+}
+async function talkRodolfo(){
+  await talk('Guía Rodolfo','Bienvenido a la cima. Este es el Monumento al Ejército de los Andes, del escultor Juan Manuel Ferrari, inaugurado en 1914.');
+  await talk('Guía Rodolfo','Homenajea al ejército que el general San Martín armó acá en Mendoza para cruzar la cordillera en 1817.');
+  await talk('Guía Rodolfo','Y si mirás para el oeste, en un día claro se ve el Aconcagua: 6.961 metros, el más alto de América. Usá el zoom de la cámara.');
+  await talk('José','¡Qué arrecho, profe! Digo… qué impresionante.');
+}
+async function talkLucia(){await talk('Doña Carmen','Los bancos y el mural son de azulejos, como en Andalucía. Para mí es la plaza más linda de Mendoza, y no lo digo porque viva enfrente.');await talk('Doña Carmen','Sacale una foto al mural, que sale divino con el sol de la tarde.')}
+async function talkKevin(){await talk('Mati','¡Hola! Acá salimos a correr y a tomar mate al lado del lago. Si vas al Cerro, llevá agua, que el sol pega fuerte.');await talk('Mati','Y si de repente se pone todo amarillo y caliente, es el Zonda. Viento seco que baja de la cordillera. Cerrá bien los ojos.')}
+async function talkTito(){await talk('Don Tito','¿Ves esas zanjitas al costado de la calle? Son las acequias. Mendoza es un desierto, m\'hijo: todo este verde es agua de deshielo que corre por ahí.');await talk('José','O sea que los árboles tienen riego propio. ¡Qué bien pensado, chamo!');await talk('Don Tito','Los plátanos dan sombra en verano. Eso sí: mirá por dónde pisás.')}
+async function talkRecep(){
+  if(st('arcu')===1){await talk('Recepcionista','¿Busca esto? Un pendrive que dice "PRESENTACIÓN FINAL FINAL v7". Lo dejó un muchacho muy nervioso.');await talk('José','Ese es Arcu. Siempre nervioso.');S.st.arcu=2;save();toast('Conseguiste el pendrive de Arcu');if(S.ach.has('cliente'))return}
+  if(S.ach.has('cliente')){await talk('Recepcionista','El lunes a las 9, José. No se olvide.');return}
+  await talk('Recepcionista','Buenas tardes. ¿Usted es José, de la consultora venezolana?');
+  await talk('José','¡El mismo! Vengo a la reunión con… este… con el cliente.');
+  await talk('Recepcionista','Ah, la reunión se pasó para el lunes. ¿No le llegó el mail?');
+  await talk('José','¡Excelente! Digo… ¡qué lástima! Bueno, nos vemos el lunes. (Más tiempo para pasear.)');
+  closeDlg();achieve('cliente');
+}
+
+function accept(id){if(st(id)!==0||S.done.has(id))return;S.st[id]=1;S.track=id;const m=MIS.find(m=>m.id===id);toast(`<b>Nueva misión</b>${m.t}`,true);sfx.pop();save()}
+async function quiz(w,qs){for(const [q,o,c,ok,bad] of qs){for(;;){const v=await choose(w,q,o);if(v===c){await talk(w,ok);break}await talk(w,bad+' Probá de nuevo.')}}}
+async function talkEnzo(){
+  if(S.done.has('enzo')){await talk('Enzo','¿Cómo andái, mendocino honorario? Ya se te pega el acento, eh.');return}
+  await talk('Enzo','¡Buenas! ¿Vos sois el venezolano que anda sacando fotos por todos lados? Ya sois famoso en el barrio.');
+  await talk('Enzo','A ver cuánto sabís de Mendoza. Tres preguntas: si acertás, te nombro mendocino honorario.');
+  accept('enzo');
+  await quiz('Enzo',[
+    ['¿Cómo se llama el viento caliente y seco que baja de la cordillera?',['Pampero','Zonda','Sudestada'],1,'¡Zonda! El que te deja tierra hasta en las orejas.','Nop, ese no es.'],
+    ['¿Para qué sirven las acequias?',['Para que no estacionen los autos','Para regar los árboles con agua de deshielo','Para pescar truchas'],1,'Exacto. Sin acequias, Mendoza sería puro desierto.','Jaja, no.'],
+    ['¿Cuántas plazas rodean a la Plaza Independencia?',['Dos','Cuatro','Seis'],1,'¡Cuatro! España, Italia, Chile y San Martín.','Mmm, no. Contalas en el mapa.']]);
+  await talk('Enzo','¡Aprobado! Sois oficialmente mendocino honorario. Ya podés decir "¿cómo andái?" sin que se rían.');
+  await talk('José','¡Qué orgullo, chamo! Digo… ¡qué orgullo, che!');
+  closeDlg();complete('enzo');
+}
+async function talkJulieta(){const s=st('julieta');
+  if(S.done.has('julieta')){await talk('Julieta','¡Mi salvador del termo! Si pasás por la Peatonal, siempre hay un mate para vos.');return}
+  if(s===0){await talk('Julieta','¡Ay, no puede ser! Me olvidé el termo en un banco de Plaza Italia. Sin termo no hay mate, y sin mate no hay tarde.');
+    const v=await choose('José','Mmm…',['"Yo te lo busco"','"¿Y si te compras otro?"']);
+    if(v===1)await talk('Julieta','¿Otro? ¡Ese termo era de mi abuelo! Tiene más historia que la Peatonal.');
+    await talk('Julieta','Es verde. Plaza Italia queda al suroeste de la plaza principal. ¡Te debo una!');accept('julieta');return}
+  if(s===1){await talk('Julieta','¿Y? ¿Lo encontraste? Está en un banco de Plaza Italia.');return}
+  await talk('José','¡Aquí está tu termo! La reliquia familiar, sana y salva.');
+  await talk('Julieta','¡Mi termo! Tomá un mate de agradecimiento… y ya sabés: no digas gracias si querés otro.');
+  closeDlg();complete('julieta');
+}
+async function talkCeles(){
+  if(S.done.has('celes')){await talk('Celes','¡Tu foto del atardecer ya tiene más likes que todas las mías juntas!');return}
+  if(st('celes')===0){await talk('Celes','Hola, ¿vos sois el fotógrafo venezolano? Me contaron. Necesito una foto del atardecer para mi cuenta, pero a esa hora estoy trabajando.');
+    await talk('Celes','Acá el sol se esconde atrás de la cordillera: mirá hacia el oeste entre las 18:30 y las 20:30.');
+    await talk('José','¡Hecho! Un atardecer mendocino con ojo tinaquillero.');accept('celes');
+    if(hour()<17)toast('Tip: dormir la siesta en un banco adelanta el reloj hasta las 17:00.');return}
+  await talk('Celes','Acordate: hacia el oeste, entre las 18:30 y las 20:30. ¡Confío en vos!');
+}
+async function talkLu(){const s=st('lu');
+  if(S.done.has('lu')){await talk('Lu','Si gano la corona, te saludo desde el escenario del teatro griego. ¡Prometido!');return}
+  if(s===0){await talk('Lu','¡Socorro! Soy candidata a Reina de la Vendimia del barrio y se me cayeron cinco racimos de uva del carro. ¡Quedaron por las calles del centro!');
+    await talk('José','¿Una reina en apuros? Esto es una misión para José.');
+    await talk('Lu','¡Sos un sol! Brillan un poquito, se ven de lejos. Seguí la flecha.');accept('lu');return}
+  if(s===1){await talk('Lu',`Llevás ${S.grapes.length} de 5. ¡Faltan ${5-S.grapes.length}!`);return}
+  await talk('José','Cinco racimos, contados. No me comí ninguno… bueno, una uvita.');
+  await talk('Lu','¡Están todos! Con esto el carro queda divino. Esta Vendimia es nuestra.');
+  closeDlg();complete('lu');
+}
+async function talkNeri(){
+  if(S.done.has('neri')){await talk('Neri','Todavía no entiendo cómo subiste tan rápido. ¿Qué comen en Tinaquillo vos?');return}
+  if(st('neri')===1){await talk('Neri','¿Qué hacés hablando? ¡Corré!');return}
+  await talk('Neri','¿Vos sois el que sube corriendo a todos lados? Dicen que en Tinaquillo se camina mucho.');
+  await talk('Neri','Te desafío: desde acá hasta la cima del Cerro de la Gloria en menos de 40 segundos.');
+  const v=await choose('José','¿Le entro?',['"¡Dale, arranca ya!"','"Ahora no, chamo"']);
+  if(v===1){await talk('Neri','Cuando quieras. Acá te espero.');return}
+  closeDlg();accept('neri');raceT=40;toast('<b>¡Carrera!</b>Corré con Shift hasta la cima del cerro. ¡40 segundos!',true);
+}
+async function talkNico(){const h=hour(),night=h>=21||h<4;
+  if(S.done.has('nico')){await talk('Nico','¡José! ¿Otra vuelta por Villanueva? Esta noche hay música en vivo.');return}
+  if(!night){const first=!st('nico');await talk('Nico',first?'¡Hola, José! De día Villanueva es tranqui. Venite de noche, después de las 21, y te muestro cómo es la movida.':'Todavía es temprano, José. Volvé después de las 21, que recién ahí se arma.');accept('nico');if(first)toast('Tip: en el hotel podés descansar hasta las 21:00.');return}
+  await talk('Nico','¡Viniste! Esto es Villanueva de noche: música, gente en la vereda y las mejores empanadas.');
+  const v=await choose('Nico','¿Qué pedimos?',['Empanadas mendocinas','Un vino con soda']);
+  if(v===0)await talk('Nico','Llevan carne, cebolla, huevo y aceituna, y se comen con la mano. Cuidado que queman.');
+  else await talk('Nico','¡Vino con soda! Bien de abuelo mendocino. Ya te estás integrando.');
+  await talk('José','Chamo, esta ciudad de noche es otra cosa. Mañana no me levanto ni a palos.');
+  closeDlg();complete('nico');
+}
+async function talkArcu(){const s=st('arcu');
+  if(S.done.has('arcu')){await talk('Arcu','Gracias otra vez por lo del pendrive, pana. El jefe no se enteró de nada.');return}
+  if(s===0){await talk('Arcu','¡José, por fin te encuentro! ¿Dónde estabas metido, chamo?');await talk('José','Este… en reuniones. Muchas reuniones.');
+    await talk('Arcu','Ajá. Escucha: dejé el pendrive con la presentación en la recepción de Torre Andes, en la Peatonal. Si el jefe se entera, nos mata a los dos.');accept('arcu');return}
+  if(s===1){await talk('Arcu','¿Y el pendrive? Recepción de Torre Andes, José. ¡Rápido!');return}
+  await talk('José','Aquí tienes: "PRESENTACIÓN FINAL FINAL v7".');
+  await talk('Arcu','¡Me salvaste la vida, pana! Ahora sí podemos decir que trabajamos un poquito en este viaje.');
+  closeDlg();complete('arcu');
+}
+async function talkKevo(){
+  if(S.done.has('kevo')){await talk('Kevo','¡Mi novia dice que salí bellísimo! Ya la puso de fondo de pantalla.');return}
+  if(st('kevo')===1){await talk('Kevo','Dale, chamo, que se me cansa la sonrisa. Alejate un poco, saca la cámara y dispara.');return}
+  await talk('Kevo','¡Joseeee! Necesito una foto para que mi novia vea que estoy trabajando duro… con el lago de fondo.');
+  await talk('José','¿Trabajando duro en un lago?');
+  await talk('Kevo','Detalles, chamo. Párate frente a mí, alejate unos pasos, saca la cámara y dispara.');accept('kevo');
+}
+async function talkBruno(){const s=st('bruno');
+  if(S.done.has('bruno')){await talk('Bruno','Mi mamá ya le contó a todo el edificio que le llevo un Malbec de Mendoza.');return}
+  if(s===0){await talk('Bruno','José, mi pana. Le prometí a mi mamá una botella de Malbec de verdad, de bodega. Pero tengo reunión.');
+    await talk('José','¿Reunión? ¿Tú también?');
+    await talk('Bruno','Una de verdad, chamo. Tráeme una de la Bodega Los Plátanos, bajando hacia el sur. Pregunta por Valentina.');accept('bruno');return}
+  if(s===1){await talk('Bruno','¿Y el vino? La bodega queda al sur de la ciudad, bajando por la calle.');return}
+  await talk('José','Malbec reserva, con moño y todo. Para la señora.');
+  await talk('Bruno','¡Esa es! Mi mamá va a llorar. Te debo una cena en Venezuela.');
+  closeDlg();complete('bruno');
+}
+async function benchUse(){const h=hour();
+  if(h>=13&&h<17){await fadeTo('Zzz… siesta mendocina');S.min=dayStart()+17*60;await fadeOut();await talk('José','¡Qué siestón, chamo! Ahora entiendo a los mendocinos. Ya deben estar abriendo los negocios.');closeDlg();achieve('siesta')}
+  else if(h>=21||h<6){await fadeTo('Zzz…');S.min=dayStart()+(h>=21?1440:0)+8*60;await fadeOut();await talk('José','Dormí en un banco de plaza. Mi mamá no se puede enterar de esto.')}
+  else await talk('José',h<13?'Qué fino este banco. Pero todavía no es hora de siesta: acá arranca a la una y media.':'Ya pasó la siesta. A seguir paseando.');
+}
+async function hotelUse(){const h=hour();
+  const eve=h>=6&&h<21;const opts=eve?['Dormir hasta mañana','Descansar hasta la noche (21:00)','Seguir paseando']:['Dormir hasta mañana','Seguir paseando'];
+  const v=await choose('Recepción del hotel',h>=20||h<6?'Buenas noches, señor José. ¿Va a descansar?':'Buen día, señor José. Su jefe llamó dos veces.',opts);
+  if(eve&&v===1){await fadeTo('Descansando…');S.min=dayStart()+21*60;await fadeOut();await talk('José','Ya es de noche. Dicen que Villanueva se pone buena a esta hora.');return}
+  if(v===0){await fadeTo('Día '+(day()+1));S.min=dayStart()+(h>=6?1440:0)+8*60;await fadeOut();await talk('José','¡Nuevo día en Mendoza! El informe puede esperar otro ratico.')}
+}
+async function busUse(from){const list=STOPS.filter(s=>s!==from);
+  const v=await choose('Chofer','¿A dónde vas? Son unos veinte minutos.',list.map(s=>s.n).concat(['Mejor camino']));
+  if(v>=list.length)return;const s=list[v];closeDlg();await fadeTo('En colectivo hacia '+s.n);P.x=s.x-1.2;P.z=s.z+1.5;P.y=getH(P.x,P.z);P.vy=0;S.min+=20;await fadeOut();}
+
+/* ---------------- missions logic ---------------- */
+const BOSS={4:'José, ¿cómo te fue en la reunión? Mandame el informe antes de las 18.',8:'José… ¿por qué tu estado de WhatsApp es una foto de un lago con botecitos?',13:'Arcu y Kevo me dicen que estás "haciendo networking". ¿Con quién, José? ¿Con el Aconcagua?',17:'El cliente dice que te vio tomando mate en una plaza. ¿Me explicás?',21:'Bueno, el cliente firmó igual porque dice que le caíste bien. Volvé, y traeme un Malbec.'};
+function complete(id){if(S.done.has(id))return;S.done.add(id);const m=MIS.find(m=>m.id===id);sfx.win();toast(`<b>¡Misión cumplida!</b>${m.t}`,true);
+  if(S.track===id){const n=MIS.find(m=>!S.done.has(m.id));S.track=n?n.id:null}
+  const c=S.done.size;if(BOSS[c]&&S.boss<c){S.boss=c;setTimeout(()=>phone(BOSS[c]),2200)}
+  save();if(S.done.size===MIS.length&&!S.ended){S.ended=1;save();setTimeout(endGame,4000)}}
+function achieve(id){if(S.ach.has(id))return;S.ach.add(id);const a=ACH.find(a=>a.id===id);sfx.win();toast(`<b>Logro secreto: ${a.t}</b>${a.d}`,true);save()}
+
+/* ---------------- photo mode ---------------- */
+function setZoom(z){zoom=clamp(z,1,4);$('vZ').textContent=zoom.toFixed(1)+'x'}
+function togglePhoto(on=!photoMode){if(!running||modal||(dlgOpen&&on))return;photoMode=on;$('vf').hidden=!on;$('hud').style.visibility=on?'hidden':'';jose.visible=!on;setZoom(1);if(on)pp=clamp(0.35-pitch,-0.5,0.6);camera.fov=60;camera.updateProjectionMatrix();$('mCam').textContent=on?'Salir':'Foto';$('mCam').classList.toggle('on',on)}
+const RANDOM_CAPS=['Mendoza random','Un plátano más','Detalle mendocino','Foto artística (según José)','Algo por ahí'];
+function shoot(){
+  sfx.shutter();const fl=$('flash');fl.style.transition='none';fl.style.opacity=0.9;requestAnimationFrame(()=>{fl.style.transition='opacity .45s';fl.style.opacity=0});
+  updateCam(0);renderer.render(scene,camera);
+  const src=cvs,c=document.createElement('canvas');c.width=520;c.height=Math.round(520*src.height/src.width);c.getContext('2d').drawImage(src,0,0,c.width,c.height);
+  let url='';try{url=c.toDataURL('image/jpeg',0.82)}catch(e){}
+  const dir=new THREE.Vector3();camera.getWorldDirection(dir);const half=THREE.MathUtils.degToRad(camera.fov/2);let best=null;
+  for(const id in PHOTO){const T=PHOTO[id];const v=new THREE.Vector3(...T.p).sub(camera.position);const d=v.length();if(d>T.max)continue;const ang=v.normalize().angleTo(dir);const tol=Math.min(half*0.92,Math.max(Math.atan(T.size/d),0.09)+0.05);if(ang<tol&&(!best||ang<best.ang))best={id,ang,T}}
+  const h=hour(),hh=Math.floor(h),mm=Math.floor((h-hh)*60),time=`Día ${day()} · ${String(hh).padStart(2,'0')}:${String(mm).padStart(2,'0')}`;
+  let cap=RANDOM_CAPS[Math.floor(Math.random()*RANDOM_CAPS.length)];
+  let special=null,celesMiss=false;
+  if(st('kevo')===1&&!S.done.has('kevo')){const k=NPCPOS.Kevo,v=new THREE.Vector3(k[0],1.5,k[1]).sub(camera.position),d=v.length();if(d<35&&v.normalize().angleTo(dir)<Math.max(0.12,Math.atan(1.5/d))+0.05)special='kevo'}
+  if(!special&&st('celes')===1&&!S.done.has('celes')&&dir.x<-0.55&&dir.y>-0.3){if(h>=18.5&&h<20.6)special='celes';else celesMiss=true}
+  if(special==='kevo'){cap='Kevo "trabajando duro" en el lago';complete('kevo');setTimeout(()=>toast('Kevo: ¡Salí bellísimo, chamo! Esa va directo para mi novia.'),700)}
+  else if(special==='celes'){cap='Atardecer mendocino para Celes';complete('celes');setTimeout(()=>toast('José: El sol escondiéndose atrás de la cordillera. Celes va a estar feliz.'),700)}
+  else if(best){const T=best.T;
+    if(T.cond&&!T.cond()){toast('José: '+T.fail)}
+    else{cap=T.cap;if(!S.done.has(best.id)){complete(best.id);setTimeout(()=>toast('José: '+T.say),700)}else toast('José: Otra para la colección.')}}
+  else toast(celesMiss?'José: Celes quería el atardecer: entre las 18:30 y las 20:30.':'José: Linda foto, pero no es lo que ando buscando.');
+  S.shots++;if(url)S.photos.push({url,cap,time});if(S.photos.length>40)S.photos.shift();save();
+}
+
+/* ---------------- interaction ---------------- */
+let curInt=null;
+function findInt(){let best=null,bd=1e9;for(const it of ints){if(it.cond&&!it.cond())continue;const d=Math.hypot(P.x-it.x,P.z-it.z);if(d<it.r&&Math.abs(P.y-getH(it.x,it.z))<2.5){const s=d+(it.low?1.6:0);if(s<bd){bd=s;best=it}}}return best}
+async function interact(){if(busy||dlgOpen||photoMode||modal||fadeBusy||!curInt)return;busy=true;const it=curInt;try{await it.fn()}catch(e){console.error(e)}closeDlg();busy=false}
+
+/* ---------------- input ---------------- */
+addEventListener('keydown',e=>{if(!running)return;const k=e.key.toLowerCase();
+  if(e.code==='Space'||e.key.startsWith('Arrow'))e.preventDefault();
+  if(k==='escape'){if(modal)closeModal();else if(photoMode)togglePhoto(false);return}
+  if(dlgOpen){if(k==='e'||k===' '||k==='enter')advance();else if(/^[1-5]$/.test(k)&&dOpts)pick(+k-1);return}
+  if(modal){if((k==='q'&&modal==='mLog')||(k==='g'&&modal==='mGal'))closeModal();return}
+  keys[e.code]=true;
+  if(k==='f'){togglePhoto();return}
+  if(photoMode){if(k===' '||k==='enter')shoot();if(k==='+'||k==='=')setZoom(zoom+0.5);if(k==='-'||k==='_')setZoom(zoom-0.5);return}
+  if(k==='e')interact();
+  if(k==='q')openModal('mLog');
+  if(k==='g')openModal('mGal');
+  if(e.code==='Space')jumpReq=true;
+});
+addEventListener('keyup',e=>{keys[e.code]=false});
+addEventListener('blur',()=>{for(const k in keys)keys[k]=false});
+let drag=null;
+cvs.addEventListener('pointerdown',e=>{ac();if(!running)return;try{cvs.setPointerCapture(e.pointerId)}catch(_){}drag={id:e.pointerId,x:e.clientX,y:e.clientY,m:0}});
+cvs.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.x=e.clientX;drag.y=e.clientY;drag.m+=Math.abs(dx)+Math.abs(dy);
+  const k=(photoMode?0.0035/zoom:0.006)*(isTouch?1.3:1);yaw-=dx*k;if(photoMode)pp=clamp(pp-dy*k,-1.2,1.2);else pitch=clamp(pitch+dy*0.005,-0.12,1.25)});
+const endDrag=e=>{if(drag&&drag.id===e.pointerId){if(photoMode&&drag.m<8&&!modal)shoot();drag=null}};
+cvs.addEventListener('pointerup',endDrag);cvs.addEventListener('pointercancel',e=>{if(drag&&drag.id===e.pointerId)drag=null});
+cvs.addEventListener('wheel',e=>{e.preventDefault();if(photoMode)setZoom(zoom-Math.sign(e.deltaY)*0.4);else dist=clamp(dist+Math.sign(e.deltaY)*0.8,3,16)},{passive:false});
+const joy={x:0,y:0,id:null},J=$('joy'),K=$('knob');
+function joyMove(e){const r=J.getBoundingClientRect();let dx=e.clientX-(r.left+r.width/2),dy=e.clientY-(r.top+r.height/2);const m=r.width/2-12,l=Math.hypot(dx,dy);if(l>m){dx*=m/l;dy*=m/l}joy.x=dx/m;joy.y=dy/m;K.style.transform=`translate(${dx}px,${dy}px)`}
+J.addEventListener('pointerdown',e=>{e.stopPropagation();ac();try{J.setPointerCapture(e.pointerId)}catch(_){}joy.id=e.pointerId;joyMove(e)});
+J.addEventListener('pointermove',e=>{if(e.pointerId===joy.id)joyMove(e)});
+const joyEnd=e=>{if(e.pointerId===joy.id){joy.id=null;joy.x=joy.y=0;K.style.transform=''}};J.addEventListener('pointerup',joyEnd);J.addEventListener('pointercancel',joyEnd);
+const mb=(id,fn)=>$(id).addEventListener('pointerdown',e=>{e.stopPropagation();e.preventDefault();ac();fn()});
+mb('mJump',()=>{if(photoMode)shoot();else jumpReq=true});
+mb('mAct',()=>{if(dlgOpen)advance();else interact()});
+mb('mRun',()=>{runToggle=!runToggle;$('mRun').classList.toggle('on',runToggle)});
+mb('mCam',()=>togglePhoto());
+$('prompt').onclick=()=>interact();
+$('bLog').onclick=()=>openModal('mLog');$('bGal').onclick=()=>openModal('mGal');$('bCam').onclick=()=>togglePhoto();$('track').onclick=()=>openModal('mLog');
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeModal());
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('pointerdown',e=>{if(e.target===m&&m.id!=='end')closeModal()}));
+
+/* ---------------- modals ---------------- */
+function openModal(id){if(photoMode)togglePhoto(false);if(dlgOpen)return;modal=id;for(const k in keys)keys[k]=false;if(id==='mLog')renderLog();if(id==='mGal')renderGal();$(id).hidden=false}
+function closeModal(){if(!modal)return;$(modal).hidden=true;modal=null}
+function renderLog(){
+  const kd={foto:'Foto',talk:'Charla',lugar:'Lugar'};
+  const grp=[['l','Lugares de Mendoza'],['m','Mendocinos'],['c','Compañeros de viaje']];
+  $('logList').innerHTML=grp.map(([g,n])=>{const ms=MIS.filter(m=>(m.g||'l')===g);return `<div class="gh">${n} · ${ms.filter(m=>S.done.has(m.id)).length}/${ms.length}</div>`+ms.map(m=>`<button class="mi${S.done.has(m.id)?' ok':''}${S.track===m.id?' tr':''}" data-id="${m.id}"><span class="ck">${S.done.has(m.id)?'✓':''}</span><span><span class="nm">${m.t}</span><br><span class="ds">${mdesc(m)}</span></span><span class="kd ${m.k}">${kd[m.k]}</span></button>`).join('')}).join('');
+  $('logList').querySelectorAll('button').forEach(b=>b.onclick=()=>{const id=b.dataset.id;if(!S.done.has(id)){S.track=id;save();closeModal()}});
+  $('achList').innerHTML=ACH.map(a=>{const ok=S.ach.has(a.id);return `<div class="mi${ok?' ok':''}"><span class="ck">${ok?'✓':'?'}</span><span><span class="nm">${ok?a.t:'Logro secreto'}</span><br><span class="ds">${ok?a.d:'Seguí explorando Mendoza…'}</span></span><span></span></div>`}).join('');
+}
+function renderGal(){const g=$('gal');$('galSub').textContent=S.photos.length?`${S.photos.length} foto${S.photos.length>1?'s':''} de esta sesión.`:'Todavía no sacaste fotos. Apretá F.';
+  g.innerHTML='';S.photos.slice().reverse().forEach(p=>{const f=document.createElement('figure');const i=document.createElement('img');i.src=p.url;i.alt=p.cap;const c=document.createElement('figcaption');c.textContent=p.cap;const sm=document.createElement('small');sm.textContent=p.time;c.appendChild(sm);f.append(i,c);g.appendChild(f)})}
+const gstep=d=>{const g=$('gal'),f=g.querySelector('figure');if(f)g.scrollBy({left:d*(f.offsetWidth+14),behavior:'smooth'})};
+$('gPrev').onclick=()=>gstep(-1);$('gNext').onclick=()=>gstep(1);
+addEventListener('keydown',e=>{if(modal==='mGal'){if(e.key==='ArrowLeft')gstep(-1);if(e.key==='ArrowRight')gstep(1)}});
+function endGame(){phone(BOSS[MIS.length]);setTimeout(()=>{if(photoMode)togglePhoto(false);closeModal();const m=Math.floor(S.play/60);
+  $('endStats').innerHTML=[[S.done.size+'/'+MIS.length,'misiones'],[S.ach.size+'/'+ACH.length,'logros'],[S.shots,'fotos'],[day(),'días en Mendoza'],[m+' min','jugados']].map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('');
+  modal='end';$('end').hidden=false;sfx.win()},3500)}
+$('eKeep').onclick=()=>{$('end').hidden=true;modal=null};
+$('eGal').onclick=()=>{$('end').hidden=true;modal=null;openModal('mGal')};
+$('eNew').onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()};
+
+/* ---------------- save ---------------- */
+const KEY='jose-simulator-v1';
+function save(){try{localStorage.setItem(KEY,JSON.stringify({st:S.st,grapes:S.grapes,done:[...S.done],ach:[...S.ach],min:S.min,track:S.track,shots:S.shots,zonda:S.zonda>1?2:0,quake:S.quake,ended:S.ended,boss:S.boss,x:P.x,z:P.z,play:S.play}))}catch(e){}}
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){return null}}
+
+/* ---------------- markers ---------------- */
+const mk={},mkCol={foto:0x3d9be9,talk:0xffc845,lugar:0x6fd04a};
+for(const m of MIS){const o=new THREE.Mesh(new THREE.OctahedronGeometry(0.6),new THREE.MeshBasicMaterial({color:mkCol[m.k]}));scene.add(o);mk[m.id]=o}
+const beam=new THREE.Mesh(new THREE.CylinderGeometry(0.6,0.6,160,10,1,true),new THREE.MeshBasicMaterial({color:0xffc845,transparent:true,opacity:0.28,depthWrite:false,side:THREE.DoubleSide}));scene.add(beam);
+function markers(tt){for(const m of MIS){const o=mk[m.id],q=mpos(m);if(!q){o.visible=false;continue}o.visible=!S.done.has(m.id)&&!photoMode;o.rotation.y=tt*2;o.position.set(q[0],getH(q[0],q[1])+4.4+Math.sin(tt*2.5+q[0])*0.3,q[1])}
+  const tr=MIS.find(m=>m.id===S.track&&!S.done.has(m.id)),tq=tr&&mpos(tr);beam.visible=!!tq&&!photoMode;if(tq){beam.position.set(tq[0],getH(tq[0],tq[1])+80,tq[1]);beam.material.color.setHex(mkCol[tr.k])}}
+
+/* ---------------- day cycle ---------------- */
+const SKY=[[0,0x0b1430,0.12],[5.5,0x1d2a55,0.16],[6.7,0xf3a26b,0.55],[8,0x8fc8f2,0.95],[12,0x5fb0f0,1.1],[18,0x7ab8ea,0.95],[19.6,0xf08a5d,0.55],[20.6,0x2b2f5e,0.2],[24,0x0b1430,0.12]];
+const cA=new THREE.Color(),cB=new THREE.Color(),skyC=new THREE.Color(),dustC=new THREE.Color(0xc9a15f),hemiDay=new THREE.Color(0xe4f1ff),hemiNight=new THREE.Color(0x6a7ab8),sunDir=new THREE.Vector3();
+function dayCycle(){const h=hour();let i=0;while(SKY[i+1][0]<=h)i++;const a=SKY[i],b=SKY[i+1],t=(h-a[0])/(b[0]-a[0]);
+  skyC.copy(cA.setHex(a[1])).lerp(cB.setHex(b[1]),t);let L=lerp(a[2],b[2],t);
+  const zf=clamp(zondaT/3,0,1)*(zondaT>0?1:0);if(zf>0)skyC.lerp(dustC,0.8*zf);
+  scene.background.copy(skyC);scene.fog.color.copy(skyC);
+  scene.fog.near=lerp(280,6,zf);scene.fog.far=lerp(2800,190,zf);
+  const night=clamp((0.55-L)/0.4,0,1);
+  hemi.intensity=0.45+L*0.85;hemi.color.copy(hemiNight).lerp(hemiDay,1-night);
+  const el=Math.sin((h-6)/12*Math.PI),az=(h-6)/12*Math.PI;
+  sunDir.set(Math.cos(az)*0.85,Math.max(el,0.12),-0.4).normalize();
+  sun.intensity=Math.max(0,L-0.12)*2.6*(1-zf*0.5)+(el<0?0.25:0);sun.color.setHex(el<0?0x8899cc:(el<0.25?0xffc58a:0xfff0d0));
+  sun.position.set(P.x+sunDir.x*220,sunDir.y*220,P.z+sunDir.z*220);sun.target.position.set(P.x,P.y,P.z);
+  sunDisc.position.set(camera.position.x+sunDir.x*2600,sunDir.y*2600,camera.position.z+sunDir.z*2600);sunDisc.visible=el>-0.02&&zf<0.5;
+  lampMat.emissiveIntensity=night*1.8;bulbMat.emissiveIntensity=0.25+night*2;for(const m of bMats)m.emissiveIntensity=night*0.85;
+  $('dust').style.opacity=zf*0.45;
+}
+
+/* ---------------- player ---------------- */
+const angLerp=(a,b,t)=>{const d=((b-a+Math.PI)%TAU+TAU)%TAU-Math.PI;return a+d*t};
+function collide(){const r=0.38;
+  for(const c of cols){if(P.y>=c.h)continue;if(P.x+r>c.x0&&P.x-r<c.x1&&P.z+r>c.z0&&P.z-r<c.z1){const cx=clamp(P.x,c.x0,c.x1),cz=clamp(P.z,c.z0,c.z1);const dx=P.x-cx,dz=P.z-cz,d=Math.hypot(dx,dz);
+    if(d<r){if(d>1e-5){P.x=cx+dx/d*r;P.z=cz+dz/d*r}else{const l=P.x-c.x0,rr=c.x1-P.x,t=P.z-c.z0,b=c.z1-P.z,m=Math.min(l,rr,t,b);if(m===l)P.x=c.x0-r;else if(m===rr)P.x=c.x1+r;else if(m===t)P.z=c.z0-r;else P.z=c.z1+r}}}}
+  for(const e of ellipses){const nx=(P.x-e.x)/e.rx,nz=(P.z-e.z)/e.rz,q=Math.hypot(nx,nz);if(q<1&&q>1e-4){P.x=e.x+nx/q*e.rx;P.z=e.z+nz/q*e.rz}}
+  P.x=clamp(P.x,-720,420);P.z=clamp(P.z,-430,430);
+}
+function updatePlayer(dt){
+  const frozen=dlgOpen||photoMode||fadeBusy||busy;let f=0,r=0;
+  if(!frozen){if(keys.KeyW||keys.ArrowUp)f+=1;if(keys.KeyS||keys.ArrowDown)f-=1;if(keys.KeyD||keys.ArrowRight)r+=1;if(keys.KeyA||keys.ArrowLeft)r-=1;f-=joy.y;r+=joy.x}
+  const fx=-Math.sin(yaw),fz=-Math.cos(yaw),rx=Math.cos(yaw),rz=-Math.sin(yaw);
+  let dx=fx*f+rx*r,dz=fz*f+rz*r;const l=Math.hypot(dx,dz);let spd=0;
+  if(l>0.12){const mag=Math.min(1,l);dx/=l;dz/=l;const sprint=keys.ShiftLeft||keys.ShiftRight||runToggle;spd=(sprint?12.5:6)*mag*(P.inWater?0.45:1);
+    P.face=angLerp(P.face,Math.atan2(dx,dz),Math.min(1,dt*12));P.x+=dx*spd*dt;P.z+=dz*spd*dt}
+  if(zondaT>0&&!frozen){P.x+=2.4*dt;P.z+=Math.sin(performance.now()/700)*0.6*dt}
+  collide();
+  P.speed=lerp(P.speed,spd,Math.min(1,dt*10));
+  P.inWater=P.y<0.6&&inAcequia(P.x,P.z);
+  const gy=getH(P.x,P.z)-(P.inWater?0.32:0);
+  if(jumpReq&&P.ground&&!frozen){P.vy=8.5;P.ground=false}jumpReq=false;
+  P.vy-=24*dt;P.y+=P.vy*dt;
+  if(P.y<=gy){P.y=gy;P.vy=0;P.ground=true}else if(P.ground&&P.y-gy<0.7&&P.vy<=0){P.y=gy;P.vy=0}else P.ground=false;
+  if(P.inWater&&!wasWater){sfx.splash();splash();if(!S.ach.has('acequia')){achieve('acequia');setTimeout(()=>toast('José: ¡Chamo! ¡Me metí en la acequia hasta el tobillo! Don Tito tenía razón.'),600)}}
+  wasWater=P.inWater;
+  // animation
+  const ud=jose.userData;P.phase+=dt*P.speed*1.55;const amp=Math.min(1,P.speed/6)*0.7,s=Math.sin(P.phase);
+  if(P.ground){ud.legs[0].rotation.x=s*amp;ud.legs[1].rotation.x=-s*amp;ud.arms[0].rotation.x=-s*amp*0.9;ud.arms[1].rotation.x=s*amp*0.9;ud.arms[0].rotation.z=-0.08;ud.arms[1].rotation.z=0.08}
+  else{ud.legs[0].rotation.x=-0.6;ud.legs[1].rotation.x=0.3;ud.arms[0].rotation.z=-2.4;ud.arms[1].rotation.z=2.4;ud.arms[0].rotation.x=ud.arms[1].rotation.x=0}
+  const breathe=Math.sin(performance.now()/600)*0.012;
+  jose.position.set(P.x,P.y+(P.ground?Math.abs(s)*0.06*amp:0),P.z);jose.rotation.y=P.face;ud.head.position.y=1.82+breathe;
+}
+const drops=[];function splash(){for(let i=0;i<10;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(0.06,5,4),mat(0x9fd8f0));m.position.set(P.x,P.y+0.2,P.z);scene.add(m);drops.push({m,v:new THREE.Vector3((Math.random()-0.5)*3,3+Math.random()*3,(Math.random()-0.5)*3),t:0.8})}}
+function updDrops(dt){for(let i=drops.length-1;i>=0;i--){const d=drops[i];d.v.y-=15*dt;d.m.position.addScaledVector(d.v,dt);d.t-=dt;if(d.t<=0){scene.remove(d.m);drops.splice(i,1)}}}
+
+/* ---------------- camera ---------------- */
+const tgt=new THREE.Vector3(),lk=new THREE.Vector3();
+function updateCam(dt){
+  if(photoMode){camera.position.set(P.x,P.y+1.68,P.z);lk.set(-Math.sin(yaw)*Math.cos(pp),Math.sin(pp),-Math.cos(yaw)*Math.cos(pp)).add(camera.position);camera.lookAt(lk);const fv=60/zoom;if(camera.fov!==fv){camera.fov=fv;camera.updateProjectionMatrix()}}
+  else{tgt.set(P.x,P.y+1.6,P.z);let cx=tgt.x+Math.sin(yaw)*Math.cos(pitch)*dist,cy=tgt.y+Math.sin(pitch)*dist,cz=tgt.z+Math.cos(yaw)*Math.cos(pitch)*dist;const gh=getH(cx,cz)+0.6;if(cy<gh)cy=gh;camera.position.set(cx,cy,cz);camera.lookAt(tgt)}
+  if(quakeT>0){camera.position.x+=(Math.random()-0.5)*0.35;camera.position.y+=(Math.random()-0.5)*0.25}
+}
+
+/* ---------------- npc idle ---------------- */
+function npcIdle(tt){for(const n of npcs){const p=n.p,hd=p.userData.head,d=Math.hypot(P.x-p.position.x,P.z-p.position.z);
+  let a=Math.atan2(P.x-p.position.x,P.z-p.position.z)-p.rotation.y;a=((a+Math.PI)%TAU+TAU)%TAU-Math.PI;
+  hd.rotation.y=lerp(hd.rotation.y,d<8?clamp(a,-1.1,1.1):Math.sin(tt*0.5+p.position.x)*0.3,0.08);
+  if(n.name==='Kevo'){p.userData.arms[1].rotation.x=st('kevo')===1&&!S.done.has('kevo')?-2.7:0}
+  if(!n.sit){p.userData.arms[0].rotation.z=-0.06-Math.sin(tt*1.5+p.position.z)*0.04;p.userData.arms[1].rotation.z=0.06+Math.sin(tt*1.5+p.position.z)*0.04}}}
+
+/* ---------------- world events ---------------- */
+function events(dt){const h=hour();
+  if(!S.done.has('cerro')&&Math.hypot(P.x-CERRO.x,P.z-CERRO.z)<14&&P.y>36){complete('cerro');setTimeout(()=>toast('José: ¡Llegué a la cima! Desde aquí se ve toda Mendoza… y la cordillera completa.'),700)}
+  if(!S.quake&&h>=11.2&&h<13&&!dlgOpen&&!busy){S.quake=1;quakeT=3.5;sfx.rumble();toast('José: ¡¿QUÉ FUE ESO?! ¡Se movió todo, chamo!');setTimeout(()=>{toast('Un mendocino que pasaba: «Tranqui, fue un temblorcito. Acá es normal.»');achieve('temblor')},4200);save()}
+  if(quakeT>0)quakeT-=dt;
+  if(!S.zonda&&h>=17.3&&h<19.5&&!dlgOpen&&!busy){S.zonda=1;zondaT=45;toast('¡Viento Zonda! Caliente, seco y con tierra. Los mendocinos cierran todas las ventanas.');phone('¿José? ¿Por qué se escucha tanto viento? ¿Estás en la oficina?')}
+  if(zondaT>0){zondaT-=dt;if(zondaT<=0){S.zonda=2;achieve('zonda');toast('José: Se calmó… tengo tierra hasta en las orejas.')}}
+  if(st('lu')===1)GR.forEach((g,i)=>{if(!S.grapes.includes(i)&&Math.hypot(P.x-g[0],P.z-g[1])<1.9){S.grapes.push(i);tone(880,0.15,'triangle',0.1);toast(`Racimo de uva ${S.grapes.length}/5`);if(S.grapes.length>=5){S.st.lu=2;setTimeout(()=>toast('José: ¡Los cinco! A llevárselos a Lu, en Plaza San Martín.'),600)}save()}});
+  if(st('neri')===1&&!S.done.has('neri')){raceT-=dt;if(Math.hypot(P.x-CERRO.x,P.z-CERRO.z)<14&&P.y>36){const t=Math.round(40-raceT);complete('neri');setTimeout(()=>toast(`José: ¡${t} segundos! ¡Así corremos en Tinaquillo!`),900)}else if(raceT<=0){S.st.neri=0;save();phone('Jajaja, casi. Volvé a los Portones y lo intentamos de nuevo.','Neri')}}
+  const tr=MIS.find(m=>m.id===S.track),tq=tr&&mpos(tr);if(tq&&tr.k==='foto'&&!S.done.has(tr.id)&&!hinted.has(tr.id+st(tr.id))&&(tr.g?st(tr.id)===1:true)&&Math.hypot(P.x-tq[0],P.z-tq[1])<30){hinted.add(tr.id+st(tr.id));toast(isTouch?'Tocá Foto, apuntá y tocá la pantalla para disparar.':'Apretá F para sacar la cámara, apuntá y hacé clic.')}
+}
+
+/* ---------------- HUD & minimap ---------------- */
+function hudUpdate(){const h=hour(),hh=Math.floor(h),mm=Math.floor((h-hh)*60);$('cT').textContent=String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0');
+  $('cS').textContent=(h<6?'Madrugada':h<12?'Mañana':h<13.5?'Mediodía':h<17?'Siesta':h<20?'Tarde':'Noche')+' · Día '+day();
+  const tag=$('cTag');if(st('neri')===1&&!S.done.has('neri')&&raceT>0){tag.hidden=false;tag.textContent='Carrera: '+Math.ceil(raceT)+' s'}else if(zondaT>0){tag.hidden=false;tag.textContent='Viento Zonda'}else if(siesta()){tag.hidden=false;tag.textContent='Todo cerrado'}else tag.hidden=true;
+  const tr=MIS.find(m=>m.id===S.track);
+  if(tr&&!S.done.has(tr.id)){const q=mpos(tr),ds=mdesc(tr).split('. ')[0].replace(/\.$/,'');$('tT').textContent=tr.t;$('tD').textContent=(q?Math.round(Math.hypot(q[0]-P.x,q[1]-P.z))+' m · ':'')+ds}
+  else{$('tT').textContent=S.done.size===MIS.length?'¡Mendoza completada!':'Elegí una misión';$('tD').textContent='Abrí la lista de misiones'}
+  $('prog').textContent=`Misiones ${S.done.size}/${MIS.length} · Logros ${S.ach.size}/${ACH.length}`;
+}
+function arrowUpdate(){const tr=MIS.find(m=>m.id===S.track&&!S.done.has(m.id)),q=tr&&mpos(tr);const ar=$('arw');if(!q){ar.style.opacity=0.3;return}ar.style.opacity=1;
+  const a=Math.atan2(q[0]-P.x,q[1]-P.z);ar.style.transform=`rotate(${(yaw+Math.PI-a)}rad)`}
+const mc=$('map').getContext('2d');
+function drawMap(){const W=300,sc=W/340,X=x=>(x-P.x)*sc+W/2,Z=z=>(z-P.z)*sc+W/2;
+  mc.fillStyle='#cdb48a';mc.fillRect(0,0,W,W);
+  mc.fillStyle='#9a7350';mc.fillRect(X(-90),Z(200),240*sc,140*sc);
+  mc.fillStyle='#6f8f3a';for(let z=226;z<=332;z+=7.2)mc.fillRect(X(-88),Z(z),236*sc,2);
+  mc.fillStyle='#c6c0b4';mc.fillRect(X(-159),Z(-159),318*sc,318*sc);
+  mc.fillStyle='#6fa046';mc.fillRect(X(-362),Z(-143),204*sc,286*sc);
+  mc.fillStyle='#9c7b55';mc.beginPath();mc.arc(X(CERRO.x),Z(CERRO.z),CERRO.R*sc,0,TAU);mc.fill();mc.fillStyle='#b59b78';mc.beginPath();mc.arc(X(CERRO.x),Z(CERRO.z),12*sc,0,TAU);mc.fill();
+  mc.fillStyle='#3f8fb5';mc.beginPath();mc.ellipse(X(-270),Z(-20),48*sc,26*sc,0,0,TAU);mc.fill();
+  mc.fillStyle='#4b4b52';for(const s of ST){mc.fillRect(X(s-5),Z(-159),10*sc,318*sc);mc.fillRect(X(-159),Z(s-5),318*sc,10*sc)}
+  mc.fillRect(X(25),Z(158),10*sc,44*sc);mc.fillStyle='#d9c39a';mc.fillRect(X(-378),Z(25.5),220*sc,9*sc);
+  mc.fillStyle='#c79a6b';mc.fillRect(X(36),Z(-36),122*sc,12*sc);
+  mc.fillStyle='#72a44a';for(const [x,z] of [[0,0],[120,-120],[-120,-120],[-120,120]])mc.fillRect(X(x-21),Z(z-21),42*sc,42*sc);mc.fillStyle='#d8b98f';mc.fillRect(X(99),Z(99),42*sc,42*sc);
+  const col={foto:'#3d9be9',talk:'#ffc845',lugar:'#6fd04a'};
+  if(st('lu')===1){mc.fillStyle='#7b2cbf';GR.forEach((g,i)=>{if(S.grapes.includes(i))return;const x=X(g[0]),z=Z(g[1]);if(Math.hypot(x-W/2,z-W/2)<W/2-6){mc.beginPath();mc.arc(x,z,5,0,TAU);mc.fill()}})}
+  for(const m of MIS){const q=mpos(m);if(S.done.has(m.id)||!q)continue;let x=X(q[0]),z=Z(q[1]);const tr=m.id===S.track;
+    if(tr){const dx=x-W/2,dz=z-W/2,d=Math.hypot(dx,dz),R=W/2-16;if(d>R){x=W/2+dx/d*R;z=W/2+dz/d*R}}
+    else if(Math.hypot(x-W/2,z-W/2)>W/2-8)continue;
+    mc.fillStyle=col[m.k];mc.strokeStyle=tr?'#fff':'#1d1a24';mc.lineWidth=tr?5:3;mc.beginPath();mc.arc(x,z,tr?11:7,0,TAU);mc.fill();mc.stroke()}
+  mc.save();mc.translate(W/2,W/2);mc.rotate(-P.face+Math.PI);mc.fillStyle='#8a1538';mc.strokeStyle='#fff';mc.lineWidth=3;mc.beginPath();mc.moveTo(0,-14);mc.lineTo(10,11);mc.lineTo(0,5);mc.lineTo(-10,11);mc.closePath();mc.fill();mc.stroke();mc.restore();
+}
+
+/* ---------------- start ---------------- */
+async function intro(){busy=true;
+  await talk('José','¡Llegué a Mendoza, chamo! Viaje de trabajo, dicen…');
+  phone('José, recordá: reunión con el cliente en Torre Andes, sobre la Peatonal. No te me distraigas.');
+  await talk('José','La reunión… sí, sí. Pero ¿qué son esas montañas gigantes allá al oeste? ¿Y esos canalitos de agua en la calle?');
+  await talk('José','Decidido: primero conozco esta ciudad. Arranco con unas tortitas en la Peatonal Sarmiento. Sigo la flecha.');
+  closeDlg();busy=false;
+  toast(isTouch?'Joystick para caminar · arrastrá para mirar · Foto para la cámara · tocá la tarjeta de misión para ver todas':'WASD caminar · Shift correr · arrastrá para mirar · E hablar · F cámara · Q misiones',false,8000);
+}
+function startGame(cont){$('start').hidden=true;$('hud').hidden=false;if(isTouch){$('mob').hidden=false;$('tools').style.display='none'}running=true;ac();
+  const d=cont&&load();
+  if(d){S.st=d.st||{};S.grapes=d.grapes||[];if(S.st.neri===1)S.st.neri=0;d.done.forEach(i=>S.done.add(i));d.ach.forEach(i=>S.ach.add(i));Object.assign(S,{min:d.min,track:d.track,shots:d.shots||0,zonda:d.zonda||0,quake:d.quake||0,ended:d.ended||0,boss:d.boss||0,play:d.play||0});P.x=d.x;P.z=d.z;P.y=getH(P.x,P.z);toast('Bienvenido de vuelta, José.')}
+  else{try{localStorage.removeItem(KEY)}catch(e){}P.face=Math.PI;setTimeout(intro,400)}
+  hudUpdate();
+}
+$('bPlay').onclick=()=>startGame(false);$('bCont').onclick=()=>startGame(true);
+
+/* ---------------- loop ---------------- */
+const clock=new THREE.Clock();let hudT=0,saveT=0;
+function loop(){requestAnimationFrame(loop);const dt=Math.min(clock.getDelta(),0.05),tt=clock.elapsedTime;
+  if(running&&!modal){if(!dlgOpen&&!fadeBusy&&!busy)S.min+=dt;S.play+=dt;updatePlayer(dt);updateCars(dt);events(dt);updDrops(dt)}
+  else if(!running){yaw+=dt*0.04}
+  for(const f of animated)f(tt);npcIdle(tt);markers(tt);dayCycle();updateCam(dt);
+  if(running){curInt=(!dlgOpen&&!photoMode&&!busy&&!modal)?findInt():null;const pr=$('prompt');if(curInt){pr.hidden=false;const t=curInt.label;if($('pT').textContent!==t)$('pT').textContent=t;pr.querySelector('kbd').textContent=isTouch?'Usar':'E'}else pr.hidden=true;arrowUpdate()}
+  hudT-=dt;if(running&&hudT<=0){hudT=0.25;hudUpdate();drawMap()}
+  saveT+=dt;if(running&&saveT>10){saveT=0;save()}
+  renderer.render(scene,camera);
+}
+P.y=getH(P.x,P.z);jose.position.set(P.x,P.y,P.z);jose.rotation.y=P.face;
+loop();
+$('bPlay').disabled=false;$('bPlay').textContent='Jugar';$('loadmsg').textContent='Listo. Mendoza te espera.';
+{const d=load();if(d&&d.done)$('bCont').hidden=false}
+window.__jose={S,P,get yaw(){return yaw},set yaw(v){yaw=v},togglePhoto,shoot,startGame,setZoom,set pp(v){pp=v},set pitch(v){pitch=v},renderer,scene,camera};
+
+}
+</script>
+</body>
+</html>
